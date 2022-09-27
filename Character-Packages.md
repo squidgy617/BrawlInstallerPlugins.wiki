@@ -29,3 +29,17 @@ The following settings are supported by the FighterSettings.txt file:
 - **jigglypuffEFLSId** - [*Values : an EFLS ID in hex format*] : The EFLS ID/index used in the code `Jigglypuff Clone Rollout Max Charge GFX Fix [Codes, DesiacX]`
 - **jigglypuffSfxIds** - [*Values : a comma-separated list of four SFX IDs in hex format*] : The SFX IDs used in the code `Jigglypuff Clone Rollout SFX Fix [codes, DesiacX]`
 - **bowserBoneId** - [*Values : a bone ID in hex format*] : The bone ID used in the code `Bowser Clone Fire Breath Bone Fix [KingJigglypuff]`
+
+# TrophySettings.txt
+
+When packaging a character, you can include a trophy with your fighter. If you elect to do so, you will also need a "TrophySettings.txt" file in the `/Trophy/` directory of the package. This is generated automatically if you use the "Package Character" plugin and elect to include a trophy.
+
+Note that while adding trophies does appear to be stable at this time, the process is not fully understood, so this feature is considered experimental. Users have the option to opt out of installing them, though, so including them does not hurt.
+
+All of the settings are also documented in the [template packages](https://github.com/squidgy617/BrawlInstallerPlugins/wiki/Character-Packages#template-packages).
+
+The following settings are supported by the TrophySettings.txt file:
+- **trophyName** - [*Values : any string*] : The name that will display when viewing the trophy.
+- **description** - [*Values : any string*] : The description that will display when viewing the trophy. You can include '<br/>' anywhere in your description that you wish to place a line break.
+- **gameIcon1** - [*Values : a game icon index, see below*] : The index for the icon representing the system on which the character first appeared.
+- **gameIcon2** - [*Values : a game icon index, see below*] : The index for the icon representing the system on which the character last appeared.
