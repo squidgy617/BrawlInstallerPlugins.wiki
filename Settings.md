@@ -1,3 +1,5 @@
+BrawlInstaller supports a variety of different builds by allowing users to customize their settings. These settings are documented on this page.
+
 # settings.ini
 
 After [configuring settings](https://github.com/squidgy617/BrawlInstallerPlugins/wiki/Plugins#configure-settings), a settings.ini file is generated that the BrawlInstaller plugins use to determine various behaviors. This settings.ini is stored in the root folder of the user's build directory.
