@@ -1,0 +1,2 @@
+# Introduction
+Welcome to the BrawlInstallerPlugins wiki! This wiki will serve as a location for detailed documentation for the BrawlInstaller plugin suite that is out of scope for the included README.
