@@ -40,6 +40,6 @@ All of the settings are also documented in the [template packages](https://githu
 
 The following settings are supported by the TrophySettings.txt file:
 - **trophyName** - [*Values : any string*] : The name that will display when viewing the trophy.
-- **description** - [*Values : any string*] : The description that will display when viewing the trophy. You can include '<br/>' anywhere in your description that you wish to place a line break.
+- **description** - [*Values : any string*] : The description that will display when viewing the trophy. You can include `<br/>` anywhere in your description that you wish to place a line break.
 - **gameIcon1** - [*Values : a game icon index, see below*] : The index for the icon representing the system on which the character first appeared.
 - **gameIcon2** - [*Values : a game icon index, see below*] : The index for the icon representing the system on which the character last appeared.
