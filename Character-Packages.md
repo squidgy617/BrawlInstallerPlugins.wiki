@@ -18,7 +18,7 @@ These sample packages give an example of what a proper character package should 
 
 When packaging a character, you can include a "FighterSettings.txt" file in the root directory of the package. This is generated automatically if you use the "Package Character" plugin and set any values that go in this file.
 
-All of the settings are also documented in the [template packages](https://github.com/squidgy617/BrawlInstallerPlugins/wiki/Plugins#package-character).
+All of the settings are also documented in the [template packages](https://github.com/squidgy617/BrawlInstallerPlugins/wiki/Character-Packages#template-packages).
 
 The following settings are supported by the FighterSettings.txt file:
 - **throwReleasePoint** - [*Values : a comma-separated pair of float values*] : The values used in the code `ThrowN Fix and Throw Release Points v1.1c (Throw Animation Fix) [Magus]`
