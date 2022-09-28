@@ -34,6 +34,8 @@ The following settings are supported by the FighterSettings.txt file:
 
 When packaging a character, you can include a trophy with your fighter. If you elect to do so, you will also need a "TrophySettings.txt" file in the `/Trophy/` directory of the package. This is generated automatically if you use the "Package Character" plugin and elect to include a trophy.
 
+The settings in this file determine values for the trophy that appear in game, such as it's name and description.
+
 Note that while adding trophies does appear to be stable at this time, the process is not fully understood, so this feature is considered experimental. Users have the option to opt out of installing them, though, so including them does not hurt.
 
 All of the settings are also documented in the [template packages](https://github.com/squidgy617/BrawlInstallerPlugins/wiki/Character-Packages#template-packages).
@@ -43,3 +45,51 @@ The following settings are supported by the TrophySettings.txt file:
 - **description** - [*Values : any string*] : The description that will display when viewing the trophy. You can include `<br/>` anywhere in your description that you wish to place a line break.
 - **gameIcon1** - [*Values : a game icon index, see below*] : The index for the icon representing the system on which the character first appeared.
 - **gameIcon2** - [*Values : a game icon index, see below*] : The index for the icon representing the system on which the character last appeared.
+- **gameName1** - [*Values : any string*] : The name of the game in which the character first appeared.
+- **gameName2** - [*Values : any string*] : The name of the game in which the character last appeared.
+- **seriesIndex** - [*Values : a series index, see below*] : The index for the series with which the character is associated.
+
+<details>
+<summary><b>Game Icon Indexes</b></summary>
+
+Below is a list of valid values for the `gameIcon1` and `gameIcon1` settings, followed by the system the icon represents.
+- **0** - None
+- **1** - Nintendo 64
+- **2** - Gamecube
+- **3** - NES
+- **4** - Famicom Disk System
+- **5** - Nintendo DS
+- **6** - Super Nintendo
+- **7** - Gameboy Advance
+- **8** - Gameboy
+- **9** - Wii
+- **10** - Game & Watch
+</details>
+
+<details>
+<summary><b>Series Indexes</b></summary>
+
+Below is a list of valid values for the `seriesIndex` setting, followed by the series the index represents.
+- **0** - Super Smash Bros.
+- **1** - The Subspace Emissary
+- **2** - Super Mario Bros.
+- **3** - Donkey Kong
+- **4** - The Legend of Zelda
+- **5** - Metroid
+- **6** - Yoshi's Island
+- **7** - Kirby Super Star
+- **8** - Star Fox
+- **9** - Pokemon
+- **10** - F-Zero
+- **11** - Mother
+- **12** - Ice Climber
+- **13** - Fire Emblem
+- **14** - Kid Icarus
+- **15** - WarioWare
+- **16** - Pikmin
+- **17** - Animal Crossing
+- **18** - Game & Watch
+- **19** - Others
+- **20** - Metal Gear Solid
+- **21** - Sonic the Hedgehog
+</details>
