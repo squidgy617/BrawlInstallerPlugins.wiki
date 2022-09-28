@@ -3,16 +3,20 @@ Each plugin can be accessed from the Plugins menu in BrawlCrate by hovering over
 On first run of any plugin, the user will be prompted to [configure their settings](https://github.com/squidgy617/BrawlInstallerPlugins/wiki/Plugins#configure-settings) if they have not done so already.
 
 All plugins attempt to create backups of files that they modify, replace, or delete. These backups are stored in `/Backups/` in the BrawlCrate root directory. The plugins will also create a log of the work they are doing. The most recent log file created by one of the plugins can be found in `/Logs/log.txt` in the BrawlCrate root folder.
+<details>
+<summary><h1>Configuration</h1></summary>
 
-# Configuration
 ## Configure Settings
 **Usage:** Plugins menu > BrawlInstaller Plugins > Configure Settings
 
 This plugin prompts the user for input on various settings that are used by all of the plugins in this suite. Users should respond to prompts to the best of their knowledge. If the user is tasked with entering an ID, typically they may enter it in either hexadecimal (e.g. "0x21") or decimal (e.g. "33") format. After setting configuration is complete, a settings.ini file will be created in the root folder of the build directory.
 
 For a detailed breakdown of the settings configured by this plugin, see the section on the [settings.ini](https://github.com/squidgy617/BrawlInstallerPlugins/wiki/Settings#settingsini) file.
+</details>
 
-# Installer Plugins
+<details>
+<summary><h1>Installer Plugins</h1></summary>
+
 ## Install Character
 **Usage:** Plugins menu > BrawlInstaller Plugins > Install Character
 
@@ -54,8 +58,11 @@ The plugin will also modify certain Gecko codes as needed if it finds them, and 
 Once fighter installation has completed, the user will receive a message indicating a successful installation, and then they may use their updated build as they please.
 
 The plugin attempts to back up any files in your build before modifying, replacing, or deleting them, and these backups are then stored in the `/Backups/` directory in your BrawlCrate root folder. If an error occurs during execution, an error message is displayed and the backups are restored automatically. However, any files that were *added* to the build during execution are not cleaned up, so keep that in mind.
+</details>
 
-# Uninstaller Plugins
+<details>
+<summary><h1>Uninstaller Plugins</h1></summary>
+
 ## Uninstall Character
 **Usage:** Plugins menu > BrawlInstaller Plugins > Uninstall Character
 
@@ -72,8 +79,11 @@ This plugin will also modify the same codes that the "Install Character" plugin 
 After the fighter is successfully uninstalled, the user will receive a message indicating such, and then they may use their updated build as they please.
 
 The plugin attempts to back up any files in your build before modifying, replacing, or deleting them, and these backups are then stored in the `/Backups/` directory in your BrawlCrate root folder. If an error occurs during execution, an error message is displayed and the backups are restored automatically. However, any files that were *added* to the build during execution are not cleaned up, so keep that in mind.
+</details>
 
-# Extraction Plugins
+<details>
+<summary><h1>Extraction Plugins</h1></summary>
+
 ## Extract Character
 **Usage:** Plugins menu > BrawlInstaller Plugins > Extract Character
 
@@ -95,8 +105,11 @@ The user will first be prompted to select a directory to extract the character p
 Once all characters have been extracted, the user will receive a message indicating such, and they can use the extracted character packages as they please.
 
 **NOTE:** This process can take some time. Also note that some vanilla characters might be extracted as well, but since vanilla characters work differently from Ex characters, these are unlikely to work correctly.
+</details>
 
-# Packaging Plugins
+<details>
+<summary><h1>Packaging Plugins</h1></summary>
+
 ## Package Character
 **Usage:** Plugins menu > BrawlInstaller Plugins > Package Character
 
@@ -113,8 +126,11 @@ For CSPs and stock icons, users will be repeatedly prompted to select files. Eac
 If the user has Kirby hat files to package with the fighter, they will be prompted to enter a fighter ID for the Kirby hat. This is the fighter ID that the modded Kirby hat is cloned from, so for example if the Kirby hat is based on Lucario's, it should use Lucario's fighter ID of 0x21. As with most ID fields, this prompt accepts both hexadecimal and decimal formats.
 
 After the user has selected all files, they will be prompted to select an output directory and to enter a name for the file. The character package will be output to the directory chosen by the user as "{name}.zip", where {name} is the name the user entered. They will then receive a message indicated successful package creation, and this .zip can be used with the "Install Character" plugin to install the character to a build.
+</details>
 
-# Other Plugins
+<details>
+<summary><h1>Other Plugins</h1></summary>
+
 ## Output Fighter Info To Text
 **Usage:** Plugins menu > BrawlInstaller Plugins > Output Fighter Info To Text
 
@@ -127,3 +143,4 @@ All IDs printed are in decimal format except for EffectID, which is printed in h
 This plugin allows you to restore backups created when running the other plugins, such as installing or uninstalling characters. The plugins attempt to create backups of any file they modify, delete, or replace during execution, and these backups can be found in the `/Backups/` folder in your BrawlCrate root directory. The last nine backups are stored - older backups are deleted when one of the plugins attempt to back something up.
 
 When this plulgin is run, it will first check if any backups exist. If they do not, it simply displays a message and ends execution. If backups are found, the user will be displayed a list of options and prompted to enter a number associated with one of the backups in the list. Whichever backup the user selects will be restored to the user's build by copying every file within to it's respective directory into the build. Once execution completes, a message will be displayed indicating such.
+</details>
