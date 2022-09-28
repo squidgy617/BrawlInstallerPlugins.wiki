@@ -30,3 +30,6 @@ The settings currently supported by the BrawlInstaller plugins are as follows:
 - **gfxChangeExe** - [*Values : a .exe path*] : The direct path to the .exe file for Codes' gfxchange.exe tool to run when changing Effect.pac IDs. This should be in the same directory as Codes' tracechange.exe, which will also be run in the event of Effect.pac ID conflicts.
 - **installBPNames** - [*Values : true, false*] : Whether or not battle portrait nameplates should be installed to `info.pac`.
 - **installSingleplayerCosmetics** - [*Values : true, false*] : Whether or not franchise icons and BP names (if the user has opted to install them at all) should be installed into single player modes as well (e.g. Classic Mode, Home Run Contest, Training, etc).
+- **installToSse** - [*Values : true, false*] : Whether or not characters should be installed to SSE mode. This is only functional for builds that support Subspace Emissary Ex.
+- **sseUnlockStage** - [*Values : start, end*] : Indicates when characters installed into SSE mode should be unlocked. A value of `start` will cause installed characters to be unlocked at the start of the SSE campaign. A value of `end` will cause installed characters to be unlocked after defeating the final boss.
+- **installTrophies** - [*Values : true, false*] : Whether trophies included in character packages should be installed or not.
