@@ -54,6 +54,8 @@ The plugin will also modify certain Gecko codes as needed if it finds them, and 
 - Bowser Clone Fire Breath Bone Fix [KingJigglypuff]
 - Classic and All-Star Ending Choice Engine v1.1d [DukeItOut]
 - Classic and All-Star Results Music Table [DukeItOut]
+- BrawlEX Hold Shield Rewrite v4 Clone Fix [codes, ChaseMcDizzle, HyperL!nk, PyotrLuzhin, ds22, Desi]
+- Clone Classic & All-Star Result Data V1.21 [ds22, Dantarion, DukeItOut]
 
 Once fighter installation has completed, the user will receive a message indicating a successful installation, and then they may use their updated build as they please.
 
