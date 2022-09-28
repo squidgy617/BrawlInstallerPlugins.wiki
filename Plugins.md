@@ -8,10 +8,16 @@ All plugins attempt to create backups of files that they modify, replace, or del
 
 ## Configure Settings
 **Usage:** Plugins menu > BrawlInstaller Plugins > Configure Settings
+<details>
+<summary><b>Summary:</b> Allows the user to configure their build settings and saves these settings to a <code>settings.ini</code> file in the build's root folder.</summary>
+
+***
 
 This plugin prompts the user for input on various settings that are used by all of the plugins in this suite. Users should respond to prompts to the best of their knowledge. If the user is tasked with entering an ID, typically they may enter it in either hexadecimal (e.g. "0x21") or decimal (e.g. "33") format. After setting configuration is complete, a settings.ini file will be created in the root folder of the build directory.
 
 For a detailed breakdown of the settings configured by this plugin, see the section on the [settings.ini](https://github.com/squidgy617/BrawlInstallerPlugins/wiki/Settings#settingsini) file.
+</details>
+
 </details>
 
 <details>
@@ -19,6 +25,10 @@ For a detailed breakdown of the settings configured by this plugin, see the sect
 
 ## Install Character
 **Usage:** Plugins menu > BrawlInstaller Plugins > Install Character
+<details>
+<summary><b>Summary:</b> Installs a character into your build and adds them to the roster for all modes the build supports.</summary>
+
+***
 
 This plugin allows you to select the files for a Brawl character packaged in a .zip file and automatically performs all the necessary work to add the character to your build. It is primarily designed for installing brand-new characters to a build, but it also attempts to resolve issues if you attempt to overwrite an existing character within a build as well.
 
@@ -62,11 +72,34 @@ Once fighter installation has completed, the user will receive a message indicat
 The plugin attempts to back up any files in your build before modifying, replacing, or deleting them, and these backups are then stored in the `/Backups/` directory in your BrawlCrate root folder. If an error occurs during execution, an error message is displayed and the backups are restored automatically. However, any files that were *added* to the build during execution are not cleaned up, so keep that in mind.
 </details>
 
+## Install Sub Character
+**Usage:** Plugins menu > BrawlInstaller Plugins > Install Sub Character
+<details>
+<summary><b>Summary:</b> Installs a character as a sub character for a base character of your choosing. The sub character can then be chosen by holding "L" when selecting the base character in standard modes, or by using the C-stick while hovering over the base character in SSE.</summary>
+
+***
+
+This plugin installs a fighter as a sub character or L-load for a base character, if your build has the "BrawlEX Hold Shield Rewrite" code or has Subspace Emissary Ex support. To do so, it prompts you to enter the CSS slot ID of the character you would like to use as a base. Afterwards, it shows the same prompts as the "Install Character" plugin, and then it performs all of the same actions as the aforementioned plugin, with the following differences:
+- Characters are not added to the character select screen.
+- The hold shield rewrite code is modified to add an entry for the character.
+- The sora_adv_stage.rel file is modified to add a sub character entry.
+
+Once installation is complete, the character can be accessed by holding "L" when selecting the base character on the character select screen in standard modes. In SSE, the character can be selected by hovering over the base character and pressing the C-stick in any direction.
+
+**NOTE:** The sub character functionality does not work in SSE mode if you select a base character who already has or is a sub character. For instance, assigning your character as a sub character of Pokemon Trainer or any of his Pokemon will not work. This is a limitation of Subspace Emissary Ex.
+</details>
+
+</details>
+
 <details>
 <summary><h1>Uninstaller Plugins</h1></summary>
 
 ## Uninstall Character
 **Usage:** Plugins menu > BrawlInstaller Plugins > Uninstall Character
+<details>
+<summary><b>Summary:</b> Uninstalls a character completely from your build.</summary>
+
+***
 
 This plugin allows you to enter a fighter ID for a character you wish to uninstall from your build. Like other prompts, the fighter ID can be entered in either hexadecimal (e.g. "0x21") or decimal (e.g. "33") format. The user will also be prompted on whether or not they want to uninstall the fighter's victory theme or franchise icon.
 
@@ -83,11 +116,17 @@ After the fighter is successfully uninstalled, the user will receive a message i
 The plugin attempts to back up any files in your build before modifying, replacing, or deleting them, and these backups are then stored in the `/Backups/` directory in your BrawlCrate root folder. If an error occurs during execution, an error message is displayed and the backups are restored automatically. However, any files that were *added* to the build during execution are not cleaned up, so keep that in mind.
 </details>
 
+</details>
+
 <details>
 <summary><h1>Extraction Plugins</h1></summary>
 
 ## Extract Character
 **Usage:** Plugins menu > BrawlInstaller Plugins > Extract Character
+<details>
+<summary><b>Summary:</b> Prompts you to select a character and directory of your choosing, then extracts a character package from your build of that character at the specified location. This character package can then be modified or installed into other builds as desired.</summary>
+
+***
 
 This plugin allows you to enter a fighter ID for a charater you wish to extract from your build. Like other prompts, the fighter ID can be entered in either hexadecimal (e.g. "0x21") or decimal (e.g. "33") format. The user will then be asked to select a directory to extract the character to.
 
@@ -96,9 +135,14 @@ After the user has input their selections, the plugin will attempt to gather up 
 After the fighter is successfully extracted, the user will receive a message indicating such, and they can use the extracted character package as they please.
 
 **NOTE:** Characters extracted with this plugin will only contain assets present in the build, since it is impossible to create new assets for other build types. To work with builds of all settings, missing assets will need to be added manually.
+</details>
 
 ## Extract All characters
 **Usage:** Plugins menu > BrawlInstaller Plugins > Extract All Characters
+<details>
+<summary><b>Summary:</b> Allows you to select a directory, then extracts character packages from your build to that directory for every valid character in the build.</summary>
+
+***
 
 This plugin performs the same tasks as "Extract Character", but it does so for every single valid character in your build. Characters are only considered valid if they have all necessary Ex configs, and the plugin does know how to identify Ex redirects as well.
 
@@ -109,11 +153,17 @@ Once all characters have been extracted, the user will receive a message indicat
 **NOTE:** This process can take some time. Also note that some vanilla characters might be extracted as well, but since vanilla characters work differently from Ex characters, these are unlikely to work correctly.
 </details>
 
+</details>
+
 <details>
 <summary><h1>Packaging Plugins</h1></summary>
 
 ## Package Character
 **Usage:** Plugins menu > BrawlInstaller Plugins > Package Character
+<details>
+<summary><b>Summary:</b> Guides you through the process of selecting all files and entering all necessary values to create a character package for your fighter, then creates the package at a specified location.</summary>
+
+***
 
 This plugin allows you to package a character into a .zip file with the correct directory structure to be installed via the "Install Character" plugin. When run, the plugin will give the user various prompts to browse their computer for files for their character such as cosmetics, EX configs, and other character files. If the user does not have the files requested, they can simply select "Cancel" instead of choosing a file, but users should bear in mind that some files, such as EX configs and fighter files, are essential and not supplying them will make the character package not work properly.
 
@@ -130,19 +180,33 @@ If the user has Kirby hat files to package with the fighter, they will be prompt
 After the user has selected all files, they will be prompted to select an output directory and to enter a name for the file. The character package will be output to the directory chosen by the user as "{name}.zip", where {name} is the name the user entered. They will then receive a message indicated successful package creation, and this .zip can be used with the "Install Character" plugin to install the character to a build.
 </details>
 
+</details>
+
 <details>
 <summary><h1>Other Plugins</h1></summary>
 
 ## Output Fighter Info To Text
 **Usage:** Plugins menu > BrawlInstaller Plugins > Output Fighter Info To Text
+<details>
+<summary><b>Summary:</b> Creates a <code>fighter_info.txt</code> file in <code>BrawlAPI/Resources/BrawlInstaller</code> containing useful IDs for every character in your build.</summary>
+
+***
 
 This plugin will iterate through all of the EX configs in your build and print the fighter ID, name, cosmetic ID, franchise icon ID, soundbank ID, and victory theme ID of each fighter found to a fighter_info.txt file located in your `/BrawlAPI/Resources/BrawlInstaller/` directory in the BrawlCrate root folder. This can be useful if you need a reference for what IDs are available.
 
 All IDs printed are in decimal format except for EffectID, which is printed in hexadecimal format.
+</details>
 
 ## Restore Backup
+**Usage:** Plugins menu > BrawlInstaller Plugins > Restore Backup
+<details>
+<summary><b>Summary:</b> Allows you to restore a backup of your choosing, restoring all files that were modified or erased during execution of any of the plugins.</summary>
+
+***
 
 This plugin allows you to restore backups created when running the other plugins, such as installing or uninstalling characters. The plugins attempt to create backups of any file they modify, delete, or replace during execution, and these backups can be found in the `/Backups/` folder in your BrawlCrate root directory. The last nine backups are stored - older backups are deleted when one of the plugins attempt to back something up.
 
 When this plulgin is run, it will first check if any backups exist. If they do not, it simply displays a message and ends execution. If backups are found, the user will be displayed a list of options and prompted to enter a number associated with one of the backups in the list. Whichever backup the user selects will be restored to the user's build by copying every file within to it's respective directory into the build. Once execution completes, a message will be displayed indicating such.
+</details>
+
 </details>
