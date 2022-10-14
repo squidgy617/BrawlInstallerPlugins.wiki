@@ -24,7 +24,7 @@ For a detailed breakdown of the settings configured by this plugin, see the sect
 <summary><h1>Installer Plugins</h1></summary>
 
 ## Install Character
-**Usage:** Plugins menu > BrawlInstaller Plugins > Install Character
+**Usage:** Plugins menu > BrawlInstaller Plugins > Install > Install Character
 <details>
 <summary><b>Summary:</b> Installs a character into your build and adds them to the roster for all modes the build supports.</summary>
 
@@ -32,19 +32,23 @@ For a detailed breakdown of the settings configured by this plugin, see the sect
 
 This plugin allows you to select the files for a Brawl character packaged in a .zip file and automatically performs all the necessary work to add the character to your build. It is primarily designed for installing brand-new characters to a build, but it also attempts to resolve issues if you attempt to overwrite an existing character within a build as well.
 
-When used, the plugin will first prompt you to select a .zip file of your character package. It will then prompt you to enter a fighter ID followed by a cosmetic ID. If the fighter comes with a franchise icon, it will also ask if you wish to install it and prompt you for a franchise icon ID if you elect to do so. If the user elects not to install a franchise icon, they may enter an alternate franchise icon ID for the fighter to use instead. If the fighter comes with a victory theme, it will also ask if you wish to install it and, if you elect not to, it will ask if you wish to enter an alternative victory theme ID. All IDs can be entered in either hexadecimal (e.g. "0x21") or decimal (e.g. "33") format.
+When used, the plugin will first prompt you to select a .zip file of your character package. It will then display a form allowing you to choose between several modes - "Auto", "Fighter IDs", and "All IDs". In "Auto" mode, all IDs will be chosen for you automatically, requiring no further input. In "Fighter IDs" mode, you must enter a fighter ID and cosmetic ID of your choosing. In "All IDs" mode, you will enter the fighter ID and cosmetic ID, as well as IDs for the slot config, cosmetic config, and CSS slot config. All IDs must be in either decimal or hexadecimal format, and if they are not, you will receive an error when you attempt to install. This form also contains a checkbox that you can enable to install the character as a sub character, which requires you to enter a CSS slot ID for the base fighter for which you want the character to be a sub character. If this is enabled, the character will not be added to the roster, and will instead be selected by holding "L" on your base character in standard modes, or by moving the C-stick over the base character in SSE, assuming your build supports these features. Once you have chosen your options, you may click "Install" to begin installation. If any conflicts on the chosen IDs are found, the plugin will inform you as such, allowing you to either cancel or to overwrite.
 
-If an existing fighter ID is input, the user will be prompted to either overwrite the existing fighter files or enter another fighter ID. If existing fighter files are overwritten, the plugin will attempt to remove files associated with that fighter ID before installing, though it will not remove existing cosmetics. This should only be used when reinstalling the same character over a specific ID - if you are trying to remove another character and replace them, you should use the "Uninstall Character" plugin first instead. Overwriting an existing character will not account for any redirects in their config files.
+If the fighter comes with a franchise icon, it will also ask if you wish to install it and prompt you for a franchise icon ID if you elect to do so. If the user elects not to install a franchise icon, they may enter an alternate franchise icon ID for the fighter to use instead. If the fighter comes with a victory theme, it will also ask if you wish to install it and, if you elect not to, it will ask if you wish to enter an alternative victory theme ID. All IDs can be entered in either hexadecimal (e.g. "0x21") or decimal (e.g. "33") format.
 
-If an existing cosmetic ID is input, the user will be prompted to either overwrite the existing cosmetics or enter another cosmetic ID. If existing cosmetics are overwritten, the plugin will attempt to remove all cosmetics associated with that ID before installing.
+If existing fighter files are overwritten, the plugin will attempt to remove files associated with that fighter ID before installing, though it will not remove existing cosmetics. This should only be used when reinstalling the same character over a specific ID - if you are trying to remove another character and replace them, you should use the "Uninstall Character" plugin first instead. Overwriting an existing character will not account for any redirects in their config files.
+
+If existing cosmetics are overwritten, the plugin will attempt to remove all cosmetics associated with that ID before installing.
 
 If the fighter has the same internal name as an existing fighter, the user will be prompted to either overwrite the files or input a different fighter name. If files are overwritten, the plugin will remove the old files and replace them with the contents of the character package.
 
-If the fighter has the same soundbank ID as one that already exists in the build and you have QuickLava's Sawnd ID Replace Assist and Codes' porting tools, you will be prompted to change the soundbank ID for the fighter, in which case you will want to enter the soundbank ID as it would appear in your fighter's config file. If you elect not to do this, the old soundbank will be overwritten. If you do not have these tools, you may only choose to overwrite, or else installation will be aborted.
+If the fighter has the same soundbank ID as one that already exists in the build and you have QuickLava's Sawnd ID Replace Assist and Codes' porting tools, and if you did not select "Auto", you will be prompted to change the soundbank ID for the fighter, in which case you will want to enter the soundbank ID as it would appear in your fighter's config file. In "Auto" mode, this ID is chosen automatically in the event of a conflict. If you elect not to do this, the old soundbank will be overwritten. If you do not have these tools, you may only choose to overwrite, or else installation will be aborted.
 
-If the fighter has the same Effect.pac ID as one that already exists in the build and you have Codes' porting tools, you will be prompted to change the Effect.pac ID for the fighter, in which case you will want to enter the Effect.pac ID as it would appear in the fighter's moveset (e.g. "0x2A" as it would appear in "ef_custom2A"). If you elect not to do this, the old Effect.pac ID will continue to be used, which could create conflicts unless you are just reinstalling an existing character. If you do not have these tools, this part of the process will be skipped and the old Effect.pac ID will always be used.
+If the fighter has the same Effect.pac ID as one that already exists in the build and you have Codes' porting tools, and if you did not select "Auto", you will be prompted to change the Effect.pac ID for the fighter, in which case you will want to enter the Effect.pac ID as it would appear in the fighter's moveset (e.g. "0x2A" as it would appear in "ef_custom2A"). In "Auto" mode, this ID is chosen automatically in the event of a conflict. If you elect not to do this, the old Effect.pac ID will continue to be used, which could create conflicts unless you are just reinstalling an existing character. If you do not have these tools, this part of the process will be skipped and the old Effect.pac ID will always be used.
 
 After the initial setup is finished, the plugin will install the character's files based on the user's [configured settings](https://github.com/squidgy617/BrawlInstallerPlugins/wiki/Plugins#configure-settings). Files will be moved to the appropriate destinations in the user's build and modifications will be made to both the fighter files and build files as necessary to add the character to the roster. The fighter will automatically be added to the end of the character select screen if the user's build has a CSSRoster.dat. Cosmetic files such as stock icons and CSPs are imported in alphabetical order, so mod authors should ensure their files are named appropriately.
+
+If you chose "All IDs" in the first prompt, the plugin will ensure all config files have the IDs you entered, and will join them using Ex config redirects.
 
 The installer primarily supports Ex modules currently, but also supports a few other modules, including: Lucario's module, Marth's module, Sonic's module, and Pit's patched Project M module.
 
@@ -67,26 +71,53 @@ The plugin will also modify certain Gecko codes as needed if it finds them, and 
 - BrawlEX Hold Shield Rewrite v4 Clone Fix [codes, ChaseMcDizzle, HyperL!nk, PyotrLuzhin, ds22, Desi]
 - Clone Classic & All-Star Result Data V1.21 [ds22, Dantarion, DukeItOut]
 
+If you choose to install the character as a sub character, the following additional modifications are made:
+- Characters are not added to the character select screen.
+- The hold shield rewrite code is modified to add an entry for the character.
+- The sora_adv_stage.rel file is modified to add a sub character entry.
+
 Once fighter installation has completed, the user will receive a message indicating a successful installation, and then they may use their updated build as they please.
 
 The plugin attempts to back up any files in your build before modifying, replacing, or deleting them, and these backups are then stored in the `/Backups/` directory in your BrawlCrate root folder. If an error occurs during execution, an error message is displayed and the backups are restored automatically. However, any files that were *added* to the build during execution are not cleaned up, so keep that in mind.
 </details>
 
-## Install Sub Character
-**Usage:** Plugins menu > BrawlInstaller Plugins > Install Sub Character
+## Install Costume
+**Usage:** Plugins menu > BrawlInstaller Plugins > Install > Install Costume
 <details>
-<summary><b>Summary:</b> Installs a character as a sub character for a base character of your choosing. The sub character can then be chosen by holding "L" when selecting the base character in standard modes, or by using the C-stick while hovering over the base character in SSE.</summary>
+<summary><b>Summary:</b> Allows you to select cosmetics and costume .pac files and install them into your build as a costume for an existing fighter.</summary>
 
 ***
 
-This plugin installs a fighter as a sub character or L-load for a base character, if your build has the "BrawlEX Hold Shield Rewrite" code or has Subspace Emissary Ex support. To do so, it prompts you to enter the CSS slot ID of the character you would like to use as a base. Afterwards, it shows the same prompts as the "Install Character" plugin, and then it performs all of the same actions as the aforementioned plugin, with the following differences:
-- Characters are not added to the character select screen.
-- The hold shield rewrite code is modified to add an entry for the character.
-- The sora_adv_stage.rel file is modified to add a sub character entry.
+This plugin installs cosmetics and fighter .pac files into a build and makes the necessary changes to add them as a new costume for an existing fighter.
 
-Once installation is complete, the character can be accessed by holding "L" when selecting the base character on the character select screen in standard modes. In SSE, the character can be selected by hovering over the base character and pressing the C-stick in any direction.
+When run, a form will be displayed allowing the user to input the fighter ID, cosmetic ID, and CSS slot config ID of the fighter they wish to add a costume to. Below these, there are buttons the user can use to select CSPs, BPs, stock icons, and fighter .pac files for their costume. Multiple files can be selected at a time, but note that this is intended to be used for costumes with recolors - you shouldn't select completely different costumes in one install, as any cosmetics you choose will be color smashed. All files will be read by the plugin in the order provided by Windows, so it is recommended to put them in alphabetical order before selecting them, otherwise you may have mismatched files.
 
-**NOTE:** The sub character functionality does not work in SSE mode if you select a base character who already has or is a sub character. For instance, assigning your character as a sub character of Pokemon Trainer or any of his Pokemon will not work. This is a limitation of Subspace Emissary Ex.
+Once you have chosen your files, you can select "Install". If you did not fill in all file select fields, you will be warned as such, at which point you can either cancel and add the missing files or continue anyway at your own risk. If any of the IDs are not in decimal or hexadecimal format, nothing will happen and the respective erroneous text boxes will turn red.
+
+After you move on, you will be presented with another form which allows you to click through the chosen fighters' costumes using left and right arrow buttons. Costumes are displayed based on the color smash groups of both the fighters' CSPs and their stock icons, so installing a costume should not break color smash groups. You can click through the costumes to find the position where you wish to install your new costume, then select either "Insert Before" to insert your new costume before the currently displayed costume, "Insert After" to insert them after it, or "Replace" to replace it.
+
+Once you have made your decision, the plugin will attempt to install the files and set up a costume at the chosen position. Costume .pac files will be installed with the first available ID not used in the chosen fighters' CSSSlotConfig. Costume .pac files ending in a color listed below will be automatically set to that color internally:
+- Red
+- Blue
+- Yellow
+- Green
+- Purple
+- LightBlue
+- Pink
+- Brown
+- Black
+- White
+- Orange
+- Grey
+
+If a costume .pac file does not end in one of the colors listed, the user will be prompted to select a color for that file instead, using the corresponding CSP as an image.
+
+The plugin will also find any related Final, Result, Entry, MotionEtc, or Etc files for the selected costume .pac files and rename them to match.
+
+As with the other plugins, the costume installer also creates backups of any files it modifies or deletes.
+
+Once the installer has completed it's work, you will receive a message indicating as such, at which point the costume should display in the selected position in-game.
+
 </details>
 
 </details>
@@ -95,7 +126,7 @@ Once installation is complete, the character can be accessed by holding "L" when
 <summary><h1>Uninstaller Plugins</h1></summary>
 
 ## Uninstall Character
-**Usage:** Plugins menu > BrawlInstaller Plugins > Uninstall Character
+**Usage:** Plugins menu > BrawlInstaller Plugins > Uninstall > Uninstall Character
 <details>
 <summary><b>Summary:</b> Uninstalls a character completely from your build.</summary>
 
@@ -116,13 +147,28 @@ After the fighter is successfully uninstalled, the user will receive a message i
 The plugin attempts to back up any files in your build before modifying, replacing, or deleting them, and these backups are then stored in the `/Backups/` directory in your BrawlCrate root folder. If an error occurs during execution, an error message is displayed and the backups are restored automatically. However, any files that were *added* to the build during execution are not cleaned up, so keep that in mind.
 </details>
 
+## Uninstall Costume
+**Usage:** Plugins menu > BrawlInstaller Plugins > Uninstall > Uninstall Costume
+<details>
+<summary><b>Summary:</b> Allows you to uninstall a selected costume from a fighter of your choosing.</summary>
+
+***
+
+This plugin uninstalls cosmetics and fighter .pac files from a build and makes the necessary changes to remove a costume from an existing fighter.
+
+When run, the user will be prompted to enter the fighter ID, cosmetic ID, and CSS slot config ID for the fighter they wish to remove a costume from. Afterward, a form will populate which allows you to click through the chosen fighters' costumes using left and right arrow buttons. Costumes are displayed based on the color smash groups of both the fighters' CSPs and their stock icons, so uninstalling a costume should not break color smash groups. You can click through the costumes to find the costume you wish to uninstall, and then select the "Uninstall" button to remove the costume from your build. The plugin will then attempt to remove all cosmetics and files associated with the costume, as well as update files as needed to remove the costume from the build.
+
+Once the costume is uninstalled, you will receive a message indicating such, at which point the costume should no longer appear in-game.
+
+</details>
+
 </details>
 
 <details>
 <summary><h1>Extraction Plugins</h1></summary>
 
 ## Extract Character
-**Usage:** Plugins menu > BrawlInstaller Plugins > Extract Character
+**Usage:** Plugins menu > BrawlInstaller Plugins > Extract > Extract Character
 <details>
 <summary><b>Summary:</b> Prompts you to select a character and directory of your choosing, then extracts a character package from your build of that character at the specified location. This character package can then be modified or installed into other builds as desired.</summary>
 
@@ -138,7 +184,7 @@ After the fighter is successfully extracted, the user will receive a message ind
 </details>
 
 ## Extract All characters
-**Usage:** Plugins menu > BrawlInstaller Plugins > Extract All Characters
+**Usage:** Plugins menu > BrawlInstaller Plugins > Extract > Extract All Characters
 <details>
 <summary><b>Summary:</b> Allows you to select a directory, then extracts character packages from your build to that directory for every valid character in the build.</summary>
 
