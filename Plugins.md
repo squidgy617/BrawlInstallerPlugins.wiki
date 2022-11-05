@@ -127,6 +127,23 @@ Once the installer has completed it's work, you will receive a message indicatin
 
 </details>
 
+## Install Franchise Icon
+**Usage:** Plugins menu > BrawlInstaller Plugins > Install > Install Franchise Icon
+<details>
+<summary><b>Summary:</b> Allows you to select images for a franchise icon and install it into all screens used in your build.</summary>
+
+***
+
+This plugin installs franchise icons to all locations defined for use in a build.
+
+When run, the user is prompted to first select a franchise icon with a black background, and then to select one with a transparent background. After choosing the image files, the user is prompted to enter their desired franchise icon ID. The plugin then installs the selected image files to the appropriate locations in the build based on the build settings. If the chosen franchise icon ID is already in use, the user will be prompted to enter a different one.
+
+Once the franchise icons are installed in all locations, the user will receive a message indicating such. To actually use the franchise icon, the user must set a fighter's Ex config to use the chosen franchise icon ID.
+
+</details>
+
+</details>
+
 <details>
 <summary><h1>Uninstaller Plugins</h1></summary>
 
@@ -164,6 +181,23 @@ This plugin uninstalls cosmetics and fighter .pac files from a build and makes t
 When run, the user will be prompted to enter the fighter ID, cosmetic ID, and CSS slot config ID for the fighter they wish to remove a costume from. Afterward, a form will populate which allows you to click through the chosen fighters' costumes using left and right arrow buttons. Costumes are displayed based on the color smash groups of both the fighters' CSPs and their stock icons, so uninstalling a costume should not break color smash groups. You can click through the costumes to find the costume you wish to uninstall, and then select the "Uninstall" button to remove the costume from your build. The plugin will then attempt to remove all cosmetics and files associated with the costume, as well as update files as needed to remove the costume from the build.
 
 Once the costume is uninstalled, you will receive a message indicating such, at which point the costume should no longer appear in-game.
+
+</details>
+
+</details>
+
+## Uninstall Franchise Icon
+**Usage:** Plugins menu > BrawlInstaller Plugins > Install > Uninstall Franchise Icon
+<details>
+<summary><b>Summary:</b> Allows you to enter a franchise icon ID and have the corresponding franchise icon removed from your build.</summary>
+
+***
+
+This plugin uninstalls franchise icons from all locations defined for use in a build.
+
+When run, the user is prompted to enter their chosen franchise icon ID. The plugin then uninstalls the selected franchise icon from the appropriate locations in the build based on the build settings.
+
+Once the franchise icons are uninstalled in all locations, the user will receive a message indicating such.
 
 </details>
 
