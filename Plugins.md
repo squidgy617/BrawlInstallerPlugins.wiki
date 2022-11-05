@@ -125,8 +125,6 @@ Once the installer has completed it's work, you will receive a message indicatin
 
 </details>
 
-</details>
-
 ## Install Franchise Icon
 **Usage:** Plugins menu > BrawlInstaller Plugins > Install > Install Franchise Icon
 <details>
@@ -181,8 +179,6 @@ This plugin uninstalls cosmetics and fighter .pac files from a build and makes t
 When run, the user will be prompted to enter the fighter ID, cosmetic ID, and CSS slot config ID for the fighter they wish to remove a costume from. Afterward, a form will populate which allows you to click through the chosen fighters' costumes using left and right arrow buttons. Costumes are displayed based on the color smash groups of both the fighters' CSPs and their stock icons, so uninstalling a costume should not break color smash groups. You can click through the costumes to find the costume you wish to uninstall, and then select the "Uninstall" button to remove the costume from your build. The plugin will then attempt to remove all cosmetics and files associated with the costume, as well as update files as needed to remove the costume from the build.
 
 Once the costume is uninstalled, you will receive a message indicating such, at which point the costume should no longer appear in-game.
-
-</details>
 
 </details>
 
