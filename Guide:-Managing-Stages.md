@@ -6,11 +6,14 @@ For the examples in this guide, we will be using the files from the **Qbert** st
 
 If you haven't already, you may want to view the [Managing Music](https://github.com/squidgy617/BrawlInstallerPlugins/wiki/Guide:-Managing-Music) guide first, to prepare the tracklist for your stage.
 
+Note that the stage manager only supports builds using the modern Project+ tracklist system. If your build does not use this system, it may not function correctly for you.
+
 ## Stage List
 
 Upon opening the `Manage Stages` plugin, you are presented with the `Stage List` menu.
 
-![The Stage List window](https://user-images.githubusercontent.com/25260326/205821926-6489dc89-6f7f-4298-a83b-b720780d4b52.png)
+![The Stage List window](https://user-images.githubusercontent.com/25260326/206014350-430a7bfc-a574-41c2-8779-09085f4b56eb.png)
+
 
 This screen has several components.
 - **Standard/Netplay Tabs** - The tabs at the top of the screen indicate whether you are editing the offline or netplay stage lists.
@@ -18,7 +21,7 @@ This screen has several components.
 - **Unused Stage List** - On the right side of the screen is the list of stages that are currently set up in your build, but are not present on the selected stage list. Stages from this list can be moved onto the stage list using the left arrow button.
 - **Arrow Buttons** - These buttons appear in the center of the screen. The ← button moves the selected entry on the "Unused Stages" list to the "Current Stages" list. The → button moves the selected entry on the "Current Stages" list to the "Unused Stages" list.
 - **Edit** - Opens the stage editor form for the currently selected stage entry in the current stage list.
-- **Remove** - Removes the stage currently selected on the current stage list entirely, deleting it's slot, parameters, and cosmetics. You will also be prompted if you wish to remove other files associated with the entry from the build.
+- **Delete** - Deletes the stage currently selected on the current stage list entirely, deleting it's slot, parameters, and cosmetics. You will also be prompted if you wish to delete other files associated with the entry from the build.
 - **Add** - Opens the stage editor form for a brand new entry to the stage list.
 - **Save** - Saves all changes you've made to your build and runs GCTRealmate to compile edited codes.
 - **Close** - Closes the window without saving changes.
