@@ -52,4 +52,4 @@ You've successfully added the .brstm file to your build, so now you can click `S
 
 If you wish to check out the audio player with your new track, you can select the `Qbert.tlst` and click `Edit` again to bring it up, and the audio player should now be visible. In addition, if you want to have your changes in netplay as well, you can click the `Copy to Netplay` button to copy `Qbert.tlst` over to the `netplaylist` folder.
 
-And with that, you're done! Your tracklist has been added to your build, and should be able to be chosen from the stage editor.
+And with that, you're done! Your tracklist has been added to your build, and should be able to be chosen from the stage editor. You can learn how to manage stages [using this guide](https://github.com/squidgy617/BrawlInstallerPlugins/wiki/Guide:-Managing-Stages).
