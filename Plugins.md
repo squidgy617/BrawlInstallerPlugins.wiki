@@ -237,6 +237,31 @@ Once all characters have been extracted, the user will receive a message indicat
 </details>
 
 <details>
+<summary><h1>Manager Plugins</h1></summary>
+
+## Manage Music
+**Usage:** Plugins menu > BrawlInstaller Plugins > Manage > Manage Music
+<details>
+<summary><b>Summary:</b> Opens the tracklists form, which allows you to add, edit, and remove tracklists, updating the parameters and .brstm files associated with them.</summary>
+
+***
+
+This plugin uses forms with a variety of controls, which are too extensive to detail here. For more detailed information, [see the guide on managing music](https://github.com/squidgy617/BrawlInstallerPlugins/wiki/Guide:-Managing-Music).
+</details>
+
+## Manage Stages
+**Usage:** Plugins menu > BrawlInstaller Plugins > Manage > Manage Stages
+<details>
+<summary><b>Summary:</b> Opens the stage list form, which allows you to re-order, add, edit, and remove stage slots, updating their cosmetics, parameters, and more.</summary>
+
+***
+
+This plugin uses forms with a variety of controls, which are too extensive to detail here. For more detailed information, [see the guide on managing stages](https://github.com/squidgy617/BrawlInstallerPlugins/wiki/Guide:-Managing-Stages).
+</details>
+
+</details>
+
+<details>
 <summary><h1>Packaging Plugins</h1></summary>
 
 ## Package Character
