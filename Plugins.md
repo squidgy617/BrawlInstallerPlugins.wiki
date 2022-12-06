@@ -242,7 +242,7 @@ Once all characters have been extracted, the user will receive a message indicat
 ## Manage Music
 **Usage:** Plugins menu > BrawlInstaller Plugins > Manage > Manage Music
 <details>
-<summary><b>Summary:</b> Opens the tracklists form, which allows you to add, edit, and remove tracklists, updating the parameters and .brstm files associated with them.</summary>
+<summary><b>Summary:</b> Opens the tracklists form, which allows you to add, edit, and remove tracklists, updating the parameters and .brstm files associated with them. Only supports builds using the modern Project+ tracklist system.</summary>
 
 ***
 
@@ -252,7 +252,7 @@ This plugin uses forms with a variety of controls, which are too extensive to de
 ## Manage Stages
 **Usage:** Plugins menu > BrawlInstaller Plugins > Manage > Manage Stages
 <details>
-<summary><b>Summary:</b> Opens the stage list form, which allows you to re-order, add, edit, and remove stage slots, updating their cosmetics, parameters, and more.</summary>
+<summary><b>Summary:</b> Opens the stage list form, which allows you to re-order, add, edit, and remove stage slots, updating their cosmetics, parameters, and more. Only supports builds using the modern Project+ stage system.</summary>
 
 ***
 
