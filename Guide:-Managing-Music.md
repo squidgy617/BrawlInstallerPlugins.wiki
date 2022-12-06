@@ -4,6 +4,8 @@ To start with this guide, you'll first want to follow the installation instructi
 
 For the examples in this guide, we will be using the files from the **Qbert** stage by **RedipsTheCooler** and **Kapedani**. You can find this stage [here](https://gamebanana.com/mods/412458). You'll want to extract its contents before proceeding, if you intend to follow along.
 
+Note that the music manager only supports builds using the modern Project+ tracklist system. If your build does not use this system, it may not function correctly for you.
+
 ## Tracklists
 
 Upon opening the `Manage Music` plugin, you are presented with the `Tracklists` menu.
