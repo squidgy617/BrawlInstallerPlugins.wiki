@@ -6,7 +6,7 @@ For the examples in this guide, we will be using the files from the **Qbert** st
 
 If you haven't already, you may want to view the [Managing Music](https://github.com/squidgy617/BrawlInstallerPlugins/wiki/Guide:-Managing-Music) guide first, to prepare the tracklist for your stage.
 
-Note that the stage manager only supports builds using the modern Project+ tracklist system. If your build does not use this system, it may not function correctly for you.
+Note that the stage manager only supports builds using the modern Project+ stage system. If your build does not use this system, it may not function correctly for you.
 
 ## Stage List
 
