@@ -8,6 +8,8 @@ If you haven't already, you may want to view the [Managing Music](https://github
 
 Note that the stage manager only supports builds using the modern Project+ stage system. If your build does not use this system, it may not function correctly for you.
 
+You may also add additional stage lists using the `customStageLists` setting in your build's `settings.ini` file. More information on [this page](https://github.com/squidgy617/BrawlInstallerPlugins/wiki/Settings).
+
 ## Stage List
 
 Upon opening the `Manage Stages` plugin, you are presented with the `Stage List` menu.
