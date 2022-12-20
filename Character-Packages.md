@@ -31,6 +31,7 @@ The following settings are supported by the FighterSettings.txt file:
 - **jigglypuffEFLSId** - [*Values : an EFLS ID in hex format*] : The EFLS ID/index used in the code `Jigglypuff Clone Rollout Max Charge GFX Fix [Codes, DesiacX]`
 - **jigglypuffSfxIds** - [*Values : a comma-separated list of four SFX IDs in hex format*] : The SFX IDs used in the code `Jigglypuff Clone Rollout SFX Fix [codes, DesiacX]`
 - **bowserBoneId** - [*Values : a bone ID in hex format*] : The bone ID used in the code `Bowser Clone Fire Breath Bone Fix [KingJigglypuff]`
+- **trophyId** - [*Values : a trophy ID in hex format*] : The ID of the trophy that will be assigned to the character when they are installed. This is meant to be used if you wish to assign your character a trophy that already exists in the game rather than give them an entire new trophy. If you are setting up a new trophy, do not set this.
 
 # TrophySettings.txt
 
