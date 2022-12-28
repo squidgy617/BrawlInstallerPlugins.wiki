@@ -6,14 +6,14 @@ All plugins attempt to create backups of files that they modify, replace, or del
 <details>
 <summary><h1>Configuration</h1></summary>
 
-## Configure Settings
-**Usage:** Plugins menu > BrawlInstaller Plugins > Configure Settings
+## Settings
+**Usage:** Plugins menu > BrawlInstaller Plugins > Settings
 <details>
 <summary><b>Summary:</b> Allows the user to configure their build settings and saves these settings to a <code>settings.ini</code> file in the build's root folder.</summary>
 
 ***
 
-This plugin prompts the user for input on various settings that are used by all of the plugins in this suite. Users should respond to prompts to the best of their knowledge. If the user is tasked with entering an ID, typically they may enter it in either hexadecimal (e.g. "0x21") or decimal (e.g. "33") format. After setting configuration is complete, a settings.ini file will be created in the root folder of the build directory.
+This plugin opens a form allowing the user to configure build settings. A detailed breakdown of the settings featured on this form can be found [here](https://github.com/squidgy617/BrawlInstallerPlugins/wiki/Guide:-Configuring-Settings). After setting configuration is complete, a settings.ini file will be created in the root folder of the build directory.
 
 For a detailed breakdown of the settings configured by this plugin, see the section on the [settings.ini](https://github.com/squidgy617/BrawlInstallerPlugins/wiki/Settings#settingsini) file.
 </details>
