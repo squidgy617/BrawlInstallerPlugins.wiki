@@ -117,7 +117,7 @@ Once you have made your decision, the plugin will attempt to install the files a
 
 If a costume .pac file does not end in one of the colors listed, the user will be prompted to select a color for that file instead, using the corresponding CSP as an image.
 
-The plugin will also find any related Final, Result, Entry, MotionEtc, or Etc files for the selected costume .pac files and rename them to match.
+The plugin will also find any related Final, Result, Entry, MotionEtc, or Etc files for the selected costume .pac files and rename them to match. If you included Kirby hat .pacs for Falco, Donkey Kong, Mewtwo, Olimar, Jigglypuff, or Snake, these will also be renamed to match their corresponding .pac file. Note that these files are grouped with the costume .pac files based on their name, so the name should match _exactly_ other than the added suffix - e.g. if you have FitIke00.pac and want an entry to match it, it should be named FitIkeEntry00.pac - the only difference between these is the "Entry" at the end.
 
 As with the other plugins, the costume installer also creates backups of any files it modifies or deletes.
 
