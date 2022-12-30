@@ -4,7 +4,7 @@ To start with this guide, you'll first want to follow the installation instructi
 
 For the examples in this guide, we will be using the files from the **Qbert** stage by **RedipsTheCooler** and **Kapedani**. You can find this stage [here](https://gamebanana.com/mods/412458). You'll want to extract its contents before proceeding, if you intend to follow along.
 
-If you haven't already, you may want to view the [Managing Music](https://github.com/squidgy617/BrawlInstallerPlugins/wiki/Guide:-Managing-Music) guide first, to prepare the tracklist for your stage.
+If you haven't already, you may want to view the [Managing Music](https://github.com/squidgy617/BrawlInstallerPlugins/wiki/Managing-Music) guide first, to prepare the tracklist for your stage.
 
 Note that the stage manager only supports builds using the modern Project+ stage system. If your build does not use this system, it may not function correctly for you.
 
