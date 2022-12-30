@@ -1,3 +1,8 @@
 - [Home](https://github.com/squidgy617/BrawlInstallerPlugins/wiki)
+- [Character Packages](https://github.com/squidgy617/BrawlInstallerPlugins/wiki/Character-Packages)
+- [Plugins](https://github.com/squidgy617/BrawlInstallerPlugins/wiki/Plugins)
+- [Settings](https://github.com/squidgy617/BrawlInstallerPlugins/wiki/Settings)
 - Guides
     - [Configuring Settings](https://github.com/squidgy617/BrawlInstallerPlugins/wiki/Configuring-Settings)
+    - [Managing Music](https://github.com/squidgy617/BrawlInstallerPlugins/wiki/Managing-Music)
+    - [Managing Stages](https://github.com/squidgy617/BrawlInstallerPlugins/wiki/Managing-Stages)
