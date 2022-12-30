@@ -6,3 +6,4 @@
     - [Configuring Settings](https://github.com/squidgy617/BrawlInstallerPlugins/wiki/Configuring-Settings)
     - [Managing Music](https://github.com/squidgy617/BrawlInstallerPlugins/wiki/Managing-Music)
     - [Managing Stages](https://github.com/squidgy617/BrawlInstallerPlugins/wiki/Managing-Stages)
+    - [Using ID Pickers](https://github.com/squidgy617/BrawlInstallerPlugins/wiki/Using-ID-Pickers)
