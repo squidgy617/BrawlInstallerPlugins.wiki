@@ -1,3 +1,3 @@
 - [Home](https://github.com/squidgy617/BrawlInstallerPlugins/wiki)
 - Guides
-    - [Configuring Settings](https://github.com/squidgy617/BrawlInstallerPlugins/wiki/Guide:-Configuring-Settings)
+    - [Configuring Settings](https://github.com/squidgy617/BrawlInstallerPlugins/wiki/Configuring-Settings)
