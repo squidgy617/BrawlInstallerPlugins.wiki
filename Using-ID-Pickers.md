@@ -24,7 +24,7 @@ Finally, in some circumstances you may see ID pickers for less common IDs such a
 
 These ID lists are more generic, and are primarily for identifying which IDs are already being used in your build.
 
-# Modifying ID Lists
+## Modifying ID Lists
 
 ID pickers for Ex configs (e.g. Fighter, Cosmetic, CSSSlot, Slot) pull their IDs from BrawlCrate's built-in CustomLists feature. As such, you'll notice some fighters such as the ExFighters may not have the names used in your build. This can be easily modified by navigating to the `CustomLists` folder in your BrawlCrate directory and editing the text file `FighterList.txt`. Editing this file will modify what appears in the ID pickers for Ex config IDs.
 
