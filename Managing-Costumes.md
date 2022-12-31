@@ -1,14 +1,16 @@
 This serves as a guide for managing costumes in your build using the BrawlInstaller plugin suite.
 
+# Installing Costumes
+
 To start with this guide, you'll first want to follow the installation instructions on the main page. Afterward, open BrawlCrate and navigate to `Plugins > BrawlInstaller Plugins > Install > Install Costume`.
 
 For the examples in this guide, we will be using the **Brawlified Smash 2 Sonic** costume by **MetalLegacy**. You can find this costume [here](http://forums.kc-mm.com/Gallery/BrawlView.php?Number=221045). You can really use any costume you want, though, as long as you have all the necessary files.
 
 Note that the costume plugins rely on builds containing Ex configs (used in BrawlEx builds like P+Ex) **or** masquerade files (used in builds like Project+). If your build does not use these, these plugins will not work for you.
 
-## Costume Prompt
+## Install Costume Prompt
 
-Upon opening the `Install Costume` plugin, you are presented with the `Costume Prompt`. 
+Upon opening the `Install Costume` plugin, you are presented with the `Install Costume Prompt`. 
 
 ![image](https://user-images.githubusercontent.com/25260326/210120433-3c959c54-f104-497e-8809-8f7fba7fd72b.png)
 
@@ -62,7 +64,7 @@ Here are the components of this form:
 - **Insert After** - Clicking this button inserts your new costume so it will appear _after_ the costume currently displaying on the form.
 - **Replace** - Clicking this button will replace the costume currently displaying on the form with your new costume.
 
-Note that this form only displays the first costume in any color smash group, not every individual color. This is to prevent users breaking their color smash groups and causing issues. The plugin actually bases these groups off of both the CSPs *and* the stock icons, so if your stock icons have fewer color smash groups than your CSPs, for instance, you will see fewer costumes.
+Note that this form only displays the first costume in any color smash group, not every individual color. This is to prevent users breaking their color smash groups and causing issues. The plugin actually bases these groups off of both the CSPs *and* the stock icons, so if your stock icons have fewer color smash groups than your CSPs, for instance, you will see fewer costumes. If you insert a costume after one of these options, it will be inserted after the entire color smash group, and if you replace one of these options, the entire color smash group will be removed and your new costume will take its place.
 
 For our example, use the arrow buttons to reach the _last_ costume on your list. For unmodified P+ builds, this would be costume 4. Then, click "Insert After" to insert your costumes. You'll see a progress bar and some forms flashing, and eventually you'll be presented with the last set of prompts.
 
@@ -104,3 +106,17 @@ You can actually bypass the color prompt entirely if you name your `.pac` files 
 
 
 Once you've finished this, you're done! You should be able to see your costume in-game, added to the end of Sonic's costume list.
+
+# Uninstalling Costumes
+
+Uninstalling costumes is very simple. To start, navigate to `Plugins > BrawlInstaller Plugins > Uninstall > Uninstall Costume`. You'll be presented with the `Uninstall Costume` prompt.
+
+![image](https://user-images.githubusercontent.com/25260326/210125891-3e21f5c7-38d3-45f2-b713-843f58827921.png)
+
+Just like installing costumes, this prompt has three ID fields again. These are filled in exactly the same way as installing a costume. When you click "Uninstall", you will be presented with a simplified version of the costume select form.
+
+![image](https://user-images.githubusercontent.com/25260326/210125961-9dcf67fa-6213-40b8-b9e8-423204a478c4.png)
+
+This form works exactly the same as when installing a costume, except that there is only one option instead of inserting or replacing costumes: uninstall. This button simply removes the costume that you is visible on the screen. Like with installing a costume, the image represents the entire color smash group of that costume, so uninstalling it will uninstall the rest of its set as well.
+
+When you click uninstall, you will see some progress bars and then receive a message indicating success. If you go in-game, you should see the costume set is no longer an option.
