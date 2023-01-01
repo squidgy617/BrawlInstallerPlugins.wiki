@@ -36,6 +36,8 @@ These fields are as follows:
 
 Note that while you can select multiple files, CSPs and stocks will be **color smashed**, meaning they will be converted to share pixel data. This means that you should **only** import multiple costumes if they are all *recolors* of the same costume. If they are different, the cosmetics will end up looking strange in-game. If you wish to install multiple costumes that are not recolors of one another, you should do each one separately.
 
+Also, you should ensure cosmetic files are _not_ named the way they would be internally. For instance, importing a cosmetic named `MenSelchrFaceB.001` onto Mario could cause problems because this is how his CSPs are named in sc_selcharacter.pac. This can cause palettes to get assigned to the wrong textures.
+
 For our example, we are going to fill in the ID fields with Sonic's IDs - from top-to-bottom, 0x2F, 46, and 0x27. We'll navigate to the `Renders and Cosmetics > CSProject Pose` folder, for our CSPs we will choose the first five images from the `CSPs` folder in there. We will repeat this using the `BPs` folder for our BPs and the `STCs` folder for our stocks. Finally, we will select **all** the `.pac` files located in the root folder of our download, from `FitSonic00.pac` to `FitSonicEtc04.pac`. For more info on how those Etc files are read by the plugin, see the note below.
 
 Once you've filled in all fields, you can hit `Install` to proceed to the next form.
