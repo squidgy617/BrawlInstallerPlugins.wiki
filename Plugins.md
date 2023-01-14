@@ -130,13 +130,13 @@ Once the installer has completed it's work, you will receive a message indicatin
 ## Install Franchise Icon
 **Usage:** Plugins menu > BrawlInstaller Plugins > Install > Install Franchise Icon
 <details>
-<summary><b>Summary:</b> Allows you to select images for a franchise icon and install it into all screens used in your build.</summary>
+<summary><b>Summary:</b> Allows you to select images and/or a model for a franchise icon and install it into all screens used in your build.</summary>
 
 ***
 
 This plugin installs franchise icons to all locations defined for use in a build.
 
-When run, the user is prompted to first select a franchise icon with a black background, and then to select one with a transparent background. After choosing the image files, the user is prompted to enter their desired franchise icon ID. The plugin then installs the selected image files to the appropriate locations in the build based on the build settings. If the chosen franchise icon ID is already in use, the user will be prompted to enter a different one.
+When run, the user is prompted to first select a franchise icon with a black background, then to select one with a transparent background, and finally to select a MDL0 file of their franchise icon. After choosing (or skipping) the files, the user is prompted to enter their desired franchise icon ID. The plugin then installs the selected image and model files to the appropriate locations in the build based on the build settings. If a model file is imported, the transparent background icon will be skipped. If the chosen franchise icon ID is already in use, the user will be prompted to enter a different one.
 
 Once the franchise icons are installed in all locations, the user will receive a message indicating such. To actually use the franchise icon, the user must set a fighter's Ex config to use the chosen franchise icon ID.
 
