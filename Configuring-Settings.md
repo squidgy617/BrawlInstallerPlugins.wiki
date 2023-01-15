@@ -8,7 +8,7 @@ Most of the options in this form should be self-explanatory, but this documentat
 
 Upon opening the `Settings` plugin, you will be presented with the `Build Settings` menu.
 
-![image](https://user-images.githubusercontent.com/25260326/209746282-bd97d687-6c59-4fed-946c-c424fc66c483.png)
+![image](https://user-images.githubusercontent.com/25260326/212574394-2f3c7d87-8717-4004-a7b4-010bebce90c0.png)
 
 This screen has numerous configurable options. The first thing to note, however, is that every option has a tooltip associated with it. Hover over any labels on the form to see a tooltip explaining what that setting means. This should be sufficient to learn about most of the settings, but if some are still confusing, read on.
 
@@ -72,7 +72,9 @@ The configuration settings section contains general options related to actions t
 
 - <b>Install Fighters to SSE</b> - When checked, characters will be installed to Subspace Emissary mode. Only check this option if your build supports [Kapedani's Subspace Emissary Ex](https://github.com/Sammi-Husky/BrawlEx/releases). This comes with the latest version of P+Ex.
 
-- <b>Install Tropies</b> - When checked, new trophies will be installed whenever they are available as part of a character package. While adding trophies appears to be stable at this time, some properties are unknown, so this feature is considered experimental at this time.
+- <b>Install Trophies</b> - When checked, new trophies will be installed whenever they are available as part of a character package. While adding trophies appears to be stable at this time, some properties are unknown, so this feature is considered experimental at this time.
+
+- <b>Install Victory Themes</b> - When checked, victory and credits themes will be installed whenever they are available as part of a character package. Only select this if your build supports Project+'s modern tracklist system. Most modern builds, such as P+Ex and PMEX REMIX, use this.
 
 - <b>SSE Unlock Stage</b> - When characters are installed to Subspace Emissary mode, this setting determines whether they are unlocked right away, or are locked until completing the mode. Selecting `Start` will make it so fighters are unlocked from the start by default, and selecting `End` will make it so fighters are not unlocked until completing the story by default.
 
