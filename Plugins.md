@@ -80,7 +80,7 @@ If you choose to install the character as a sub character, the following additio
 
 Once fighter installation has completed, the user will receive a message indicating a successful installation, and then they may use their updated build as they please.
 
-The plugin attempts to back up any files in your build before modifying, replacing, or deleting them, and these backups are then stored in the `/Backups/` directory in your BrawlCrate root folder. If an error occurs during execution, an error message is displayed and the backups are restored automatically. However, any files that were *added* to the build during execution are not cleaned up, so keep that in mind.
+The plugin attempts to back up any files in your build before modifying, replacing, or deleting them, and these backups are then stored in the `/Backups/` directory in your BrawlCrate root folder. If an error occurs during execution, an error message is displayed and the backups are restored automatically. Any files that were added by the plugins during execution will also be removed.
 
 **NOTE:** The sub character functionality does not work in SSE mode if you select a base character who already has or is a sub character. For instance, assigning your character as a sub character of Pokemon Trainer or any of his Pokemon will not work. This is a limitation of Subspace Emissary Ex.
 
@@ -166,7 +166,7 @@ This plugin will also modify the same codes that the "Install Character" plugin 
 
 After the fighter is successfully uninstalled, the user will receive a message indicating such, and then they may use their updated build as they please.
 
-The plugin attempts to back up any files in your build before modifying, replacing, or deleting them, and these backups are then stored in the `/Backups/` directory in your BrawlCrate root folder. If an error occurs during execution, an error message is displayed and the backups are restored automatically. However, any files that were *added* to the build during execution are not cleaned up, so keep that in mind.
+The plugin attempts to back up any files in your build before modifying, replacing, or deleting them, and these backups are then stored in the `/Backups/` directory in your BrawlCrate root folder. If an error occurs during execution, an error message is displayed and the backups are restored automatically. Any files that were added by the plugins during execution will also be removed.
 </details>
 
 ## Uninstall Costume
