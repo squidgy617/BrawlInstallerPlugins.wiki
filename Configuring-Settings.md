@@ -8,7 +8,7 @@ Most of the options in this form should be self-explanatory, but this documentat
 
 Upon opening the `Settings` plugin, you will be presented with the `Build Settings` menu.
 
-![image](https://user-images.githubusercontent.com/25260326/212574394-2f3c7d87-8717-4004-a7b4-010bebce90c0.png)
+![image](https://user-images.githubusercontent.com/25260326/213843399-625f7375-9519-43c0-9e25-dac85b225db6.png)
 
 This screen has numerous configurable options. The first thing to note, however, is that every option has a tooltip associated with it. Hover over any labels on the form to see a tooltip explaining what that setting means. This should be sufficient to learn about most of the settings, but if some are still confusing, read on.
 
