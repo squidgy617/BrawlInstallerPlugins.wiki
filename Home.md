@@ -1,2 +1,2 @@
 # Introduction
-Welcome to the BrawlInstallerPlugins wiki! This wiki will serve as a location for detailed documentation for the BrawlInstaller plugin suite that is out of scope for the included README.
+Welcome to the BrawlInstallerPlugins wiki! This wiki will serve as a location for detailed documentation for the BrawlInstaller plugin suite that is out of scope for the included [README](https://github.com/squidgy617/BrawlInstallerPlugins). Before viewing the pages on this wiki, you may want to review the README if you have not already done so.
