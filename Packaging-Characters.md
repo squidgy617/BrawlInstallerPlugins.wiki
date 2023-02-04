@@ -1,4 +1,4 @@
-This serves as a guide for creating character packages using the BrawlInstaller plugin suite.
+This serves as a guide to all the fields in the character package form in the BrawlInstaller plugin suite.
 
 To start with this guide, you'll first want to follow the installation instructions on the main page. Afterward, open BrawlCrate and navigate to `Plugins > BrawlInstaller Plugins > Package Character`.
 
@@ -210,6 +210,20 @@ These are settings used to configure Gecko codes included in some builds. You ca
 
 ## Trophy Settings
 
-This section covers the fields used to configure a trophy for your fighter.
+This section covers the fields used to configure a trophy for your fighter. For more info on these settings, you can see the TrophySettings.txt section of the [Character Packages](https://github.com/squidgy617/BrawlInstallerPlugins/wiki/Character-Packages) page.
 
 ![image](https://user-images.githubusercontent.com/25260326/216791544-f6850c58-9ff6-4499-8a28-b7de6df48512.png)
+
+- **Include Trophy?** - A checkbox indicating whether you want to include a trophy with your fighter or not. Unchecked by default. Leave unchecked if you don't wish to configure a trophy, and check this box if you would like to configure one.
+- **Name** - The name of the trophy as it appears in the trophy viewer.
+- **Description** - The description of your trophy as it appears in the trophy viewer.
+- **Game Icon 1** - An icon representing the first console the character appeared on. If you do not select an item from this list, it will default to "None".
+- **Game Icon 2** - An icon representing the last console the character appeared on. If you do not select an item from this list, it will default to "None".
+- **Game Name 1** - The name of the first game the character appeared in.
+- **Game Name 2** - The name of the last game the character appeared in.
+- **Series** - The series the character is from, which determines what series the trophy is displayed under in the gallery. If you do not select an item from this list, it will default to "Others".
+- **Thumbnail** - The thumbnail for the trophy, as it appears in the gallery.
+
+# Conclusion
+
+Once you've finished making any changes, you can click "Save" or "Save As..." in the bottom-right corner to save your package as a .zip file. This .zip file can then be installed into a build using the ["Install Character"](https://github.com/squidgy617/BrawlInstallerPlugins/wiki/Managing-Characters) plugin.
