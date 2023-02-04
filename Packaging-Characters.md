@@ -224,6 +224,12 @@ This section covers the fields used to configure a trophy for your fighter. For 
 - **Series** - The series the character is from, which determines what series the trophy is displayed under in the gallery. If you do not select an item from this list, it will default to "Others".
 - **Thumbnail** - The thumbnail for the trophy, as it appears in the gallery.
 
+# README
+
+This section includes a simple text field where you can type any information that you'd like to have included in a README in the character package.
+
+![image](https://user-images.githubusercontent.com/25260326/216792020-f61a50f8-8c75-4d0c-a41e-8a4a9e742a84.png)
+
 # Conclusion
 
 Once you've finished making any changes, you can click "Save" or "Save As..." in the bottom-right corner to save your package as a .zip file. This .zip file can then be installed into a build using the ["Install Character"](https://github.com/squidgy617/BrawlInstallerPlugins/wiki/Managing-Characters) plugin.
