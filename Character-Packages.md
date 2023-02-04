@@ -1,7 +1,7 @@
 The Install Character plugin works by extracting files from a "Character Package", a .zip file containing the fighter's files, cosmetics, etc. with a particular directory structure.
 
-If you wish to add a character with the installer plugin, the character **must** be packaged in the correct way. This can be done manually (recommended that you use one of [these templates](https://github.com/squidgy617/BrawlInstallerPlugins/wiki/Character-Packages#template-packages)) or by using the [Package Character](
-https://github.com/squidgy617/BrawlInstallerPlugins/wiki/Plugins#package-character) plugin in this suite. Character packages can also be extracted from a build using the [Extract Character](https://github.com/squidgy617/BrawlInstallerPlugins/wiki/Plugins#extract-character) plugin.
+If you wish to add a character with the installer plugin, the character **must** be packaged in the correct way. This can be done manually (it is recommended that you use one of [these templates](https://github.com/squidgy617/BrawlInstallerPlugins/wiki/Character-Packages#template-packages)) or by using the [Package Character](
+https://github.com/squidgy617/BrawlInstallerPlugins/wiki/Packaging-Characters) plugin in this suite, which is the recommended method. Character packages can also be extracted from a build using the [Extract Character](https://github.com/squidgy617/BrawlInstallerPlugins/wiki/Plugins#extract-character) plugin, and those extracted packages can then be edited.
 
 Some character packages can be found on BrawlVault [here](http://forums.kc-mm.com/Gallery/BrawlView.php?ByUserID=28848&Moderated=All). There are also template packages available in the next section.
 
