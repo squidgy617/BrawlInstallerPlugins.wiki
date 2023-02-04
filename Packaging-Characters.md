@@ -14,7 +14,23 @@ _Note: this is the form filled in with a character package. When creating a new 
 
 This form has numerous components, which will be detailed below. Also, every control group here has a caption - if you click the caption, you can expand or collapse the entire group.
 
-## Cosmetics
+Nearly every image on this form also has a corresponding "HD" field, which is intended to be used to include HD versions of the respective cosmetic. At this time, these HD fields are not used, but can be helpful to include for manual installation by users, and eventually the plugins may support automatic installation, so it is wise to include them.
+
+Note that you do not need to fill in every available field on this form or include every possible file. Character packages that are missing some components may still be installed. For instance, if you don't wish to include REMIX cosmetics or a Kirby hat, these things can be skipped. Only include the components you wish to and the components that are necessary for the character to function - unless you want to include everything, of course.
+
+Fields with a "Browse..." button can be filled by clicking the button and selecting an appropriate file. Most files will be renamed correctly when the character is installed, but PAC files, ex configs, and ending PAC files should all have the name written correctly. IDs in these filenames will be updated automatically, however, so they can be anything.
+
+Most labels on this form also have a tooltip that can be viewed by hovering over them, which explains their function.
+
+The main form has four buttons on it, outside of any of the other groups. They are:
+- **Open** - Opens an existing character package, allowing you to edit its contents or save it to a new location.
+- **Save As...** - Allows you to save the currently opened character package to a location of your choice.
+- **Save** - Overwrites the currently opened character package with any changes you've made to it. If this is a new package, you will be prompted to choose a location instead.
+- **Cancel** - Close the form without saving.
+
+# Cosmetics
+
+This section covers the cosmetic resources used for a fighter.
 
 ## CSPs and Stocks
 
@@ -29,12 +45,9 @@ Controls here include:
 
 <p align="center"><img src="https://user-images.githubusercontent.com/25260326/216789746-9fadadcb-86d1-42f8-8e6d-3cb63ba3f2e2.png"></p>
 
-- **HD CSP** - The HD version of the CSP for the chosen color.
 - **Stock** - The stock icon for the chosen color. In most builds, this is displayed in battle to represent your stocks. It is also used in other places, such as to denote how many KOs or falls occurred on the result screen.
 
 <p align="center"><img src="https://user-images.githubusercontent.com/25260326/216789771-eed21f3a-e4c7-4c74-addb-0a1d247e31ad.png"></p>
-
-- **HD Stock** - The HD version of the stock icon for the chosen color.
 
 The "Browse" buttons here allow you to choose a .png file to use for the image above them. If you choose only a single image, only the currently selected color will have the image updated. If you choose multiple image files when browsing, the plugin will attempt to update **every** color in the "Colors" list with your newly selected image, starting with the first color in the list. If there are more colors than the number of images you chose, it will only update a number of colors equal to the number of images you selected. If no color is selected, new colors will be created upon selecting images.
 
@@ -53,12 +66,9 @@ This section lets you customize the battle portraits that will be included with 
 
 - **BP List** - A listbox on the left-hand side serves as a list of the BPs being included in the package.
 - **BP** - The BP image for the chosen list item. The BP is the battle portrait, and appears on the UI during a match.
-- **HD BP** - The HD version of the BP for the chosen list item.
 - **BP Name** - The name that appears beneath the battle portrait during a match. This is not used in most modern builds, but is used in vanilla Brawl. REMIX does not use this, so you shouldn't include it on the REMIX tab.
 
 <p align="center"><img src="https://user-images.githubusercontent.com/25260326/216790019-e1494a60-b6fe-410f-bb20-cab10b15c67e.png"></p>
-
-- **HD BP Name** - The HD version of the BP name for the chosen list item.
 
 The browse buttons here work similarly to the browse buttons in the CSPs section - you can select one file to modify the currently selected image, or select multiple to modify multiple images starting from the first.
 
@@ -83,9 +93,123 @@ This section lets you customize the character select screen icons that will be i
 <p align="center"><i>vBrawl, PM, P+, and REMIX style icons.</i></p>
 
 - **CSS Icon** - The icon that appears on the character select screen.
-- **HD CSS Icon** - The HD version of the CSS icon.
 - **Name** - The name that appears above the CSS icon on the character select screen. This is typically only used for vBrawl and PM style icons.
 
 <p align="center"><img src="https://user-images.githubusercontent.com/25260326/216790294-c7dddd32-2b26-4ad5-bbb9-e2474f8fa8f2.png"></p>
 
-- **HD Name** - The HD version of the CSS icon name.
+## Replay Icons
+
+This section lets you customize the replay icons that will be included with your character package.
+
+![image](https://user-images.githubusercontent.com/25260326/216790347-f8956058-48e7-44e3-b90c-2fb75bc82fbb.png)
+
+- **Tabs** - This section has multiple tabs. At this time, these are "vBrawl" for vanilla Brawl style replay icons and "P+" for Project+ style icons.
+
+<p align="center">
+<img src="https://user-images.githubusercontent.com/25260326/216790369-1a0ea8c7-def0-42dd-b856-b7ae111a1686.png">
+<img src="https://user-images.githubusercontent.com/25260326/216790372-d58c7cff-d484-488c-b068-8c41f9f202ac.png">
+</p>
+<p align="center"><i>vBrawl and P+ style replay icons.</i></p>
+
+- **Replay Icon** - The icon that appears in the replay menu.
+
+## Portrait Name
+
+This section lets you customize the portrait name that will be included with your character package.
+
+![image](https://user-images.githubusercontent.com/25260326/216790474-283a4f59-7f16-4ed2-a7b2-59451b8b8da2.png)
+
+- **Tabs** - This section has multiple tabs. At this time, these are "vBrawl" for vanilla Brawl style portrait names and "PM" for Project M style portrait names.
+
+<p align="center">
+<img src="https://user-images.githubusercontent.com/25260326/216790500-02033b31-97aa-4409-9270-506664b6280f.png">
+<img src="https://user-images.githubusercontent.com/25260326/216790503-8035e535-2272-44bd-9ca5-3d7ba0bea3ec.png">
+</p>
+<p align="center"><i>vBrawl and PM style portrait names.</i></p>
+
+- **Name** - The name that appears in the portrait window when selecting a character on the character select screen. Used in most modern builds, but not used in Project+.
+
+## Franchise Icon
+
+This section lets you customize the franchise icon which will be included with your character package.
+
+![image](https://user-images.githubusercontent.com/25260326/216790569-0acb55f8-a023-4a26-aef1-cae460b46318.png)
+
+- **Black** - The desired franchise icon with a black background. This is used in-game. You can use an HD version of the franchise icon if you wish, as BrawlInstaller will resize it.
+- **Transparent** - The desired franchise icon with a transparent background. This is used on the result screen if no model is included. You can **and should** use an HD version of the franchise icon for this, as BrawlInstaller will resize it and users may use this icon for HD textures as well.
+- **Model** - A MDL0 of a modeled version of the franchise icon. Modeled franchise icons are used on the result screen to ensure maximum quality when rendering them. If you don't include this, the transparent icon will be used instead.
+
+# Fighter Files
+
+This section covers the main files needed for a fighter to function.
+
+## Main Fighter Files
+
+This section covers the files used for the core functionality of the character.
+
+![image](https://user-images.githubusercontent.com/25260326/216790708-b421b692-42d8-45a9-806b-3003faa068f6.png)
+
+- **PAC Files** - The list of fighter .pac files that will be used for your character. Use the "Browse" button and select all desired files at once, and ensure the fighter name in their name is correct.
+- **Ex Configs** - The list of Ex config .dat files that will be used for your character. Use the "Browse" button to select all desired files at once, and ensure they contain "Fighter", "Cosmetic", "Slot", or "CSSSlot" in their name as appropriate.
+- **Module** - The module .rel file to be used for your character. Supported modules at this time include all Ex modules, plus the following: Marth, Sonic, Lucario, and Pit's patched Project M module.
+
+## Kirby Hat
+
+This section covers the files needed to add a Kirby hat along with your fighter. You can ignore these if you'd like to exclude a Kirby hat entirely.
+
+![image](https://user-images.githubusercontent.com/25260326/216790807-b0cca780-3c40-423d-934d-f591d05a3ab5.png)
+
+- **Kirby Hat Files** - The .pac files that will be used for the Kirby hat. Use the "Browse" button and select all desired files at once.
+- **Kirby Hat ID** - The fighter ID which the included Kirby hat is based on. If no PAC files are included, when installing the package, Kirby hat files will instead be copied from the specified fighter ID and used for the Kirby hat. For example, if you set this to Lucario's ID (0x21), Lucario's hat will be used. This field has an [ID picker](https://github.com/squidgy617/BrawlInstallerPlugins/wiki/Using-ID-Pickers).
+
+## Sound
+
+This section covers sound and music files to be included with your fighter.
+
+![image](https://user-images.githubusercontent.com/25260326/216790908-3f93175e-5a77-43b0-965a-050fb6475c24.png)
+
+- **Soundbank** - The soundbank used by your fighter.
+- **Victory Theme** - The victory theme that plays on the result screen after a match.
+- **Credits Theme** - The theme that plays during the credits for classic mode. If not included, most builds default to a placeholder.
+
+## Classic Mode
+
+This section covers files used for classic mode that you would like to include with your character.
+
+![image](https://user-images.githubusercontent.com/25260326/216790984-a4829833-6474-4d56-8ca4-06ad9b24c3ce.png)
+
+- **Classic Intro** - A .brres file used when displaying a character before a match during classic mode. Only used if you manually add your character as an opponent to classic mode.
+- **Ending PAC Files** - PAC files used for your character's All-Star and Classic mode ending images. If not included, most builds default to a placeholder. Use "Browse" to select all desired files, and ensure they include "Simple" or "All" in their name as appropriate.
+- **Ending Movie** - THP file used for your character's classic mode ending movie. If not included, most builds default to a placeholder.
+
+# Misc
+
+This section contains miscellaneous settings and files used in your character package.
+
+## Code Settings
+
+These are settings used to configure Gecko codes included in some builds. You can find more information on some of these settings in the `FighterSettings.txt` section of the [Character Packages](https://github.com/squidgy617/BrawlInstallerPlugins/wiki/Character-Packages) page.
+
+![image](https://user-images.githubusercontent.com/25260326/216791208-a73553a5-3ef5-4d49-b187-e99b7bd8e26d.png)
+
+- **Credits Theme ID** - The song ID (in hex or decimal format) to be used for the fighter's credits music in Classic and All-Star mode. This is meant to be used if you want to set your character's credits theme to a vanilla character's - don't use it if you're already including a credits theme with your fighter!
+- **Trophy ID** - The trophy ID (in hex or decimal format) to be used for the fighter's trophy. This is meant to be used if you want to set your character's trophy to a vanilla trophy - don't use it if you're already including a trophy with your fighter!
+- **Throw Release 1** - The first value to use for your fighter's throw release point, as it would appear in the code `ThrowN Fix and Throw Release Points v1.1c (Throw Animation Fix) [Magus]`. If you don't set this, a placeholder will be used.
+- **Throw Release 2** - The second value to use for your fighter's throw release point, as it would appear in the code `ThrowN Fix and Throw Release Points v1.1c (Throw Animation Fix) [Magus]`. If you don't set this, a placeholder will be used.
+- **ASM Files** - A list of ASM Gecko code files you'd like to include with your character. Users will be asked if they would like to install these codes when installing your package. Use the "Browse" button to select all desired files.
+- **Character-Specific Settings** - There are several settings in this section that only apply to clones of specific characters. You can click the character's name to expand the group and customize these settings. If you don't know anything about these settings, or your character isn't cloned from any of these, you can probably skip them. They are as follows:
+    - **Lucario** - Settings for Lucario clones.
+        - **Bone ID** - The bone ID used in the code `Lucario Clone Aura Sphere Bone ID Fix [Dantarion, ds22, PyotrLuzhin, Yohan1044, KingJigglypuff, Desi]`.
+        - **Kirby Effect ID** - The Effect.pac ID used in the code `Kirby Lucario Clone Aura Sphere GFX Fix [ds22, DesiacX, Eon]`.
+    - **Jigglypuff** - Settings for Jigglypuff clones.
+        - **Bone ID** - The bone ID used in the code `Jigglypuff Clone Rollout Bone Fix [codes, DesiacX]`.
+        - **EFLS ID** - The EFLS ID/index used in the code `Jigglypuff Clone Rollout Max Charge GFX Fix [Codes, DesiacX]`.
+        - **SFX IDs** - The SFX IDs, in order, used in the code `Jigglypuff Clone Rollout SFX Fix [codes, DesiacX]`.
+    - **Bowser** - Settings for Bowser clones.
+        - **Bone ID** - The bone ID used in the code `Bowser Clone Fire Breath Bone Fix [KingJigglypuff]`.
+
+## Trophy Settings
+
+This section covers the fields used to configure a trophy for your fighter.
+
+![image](https://user-images.githubusercontent.com/25260326/216791544-f6850c58-9ff6-4499-8a28-b7de6df48512.png)
