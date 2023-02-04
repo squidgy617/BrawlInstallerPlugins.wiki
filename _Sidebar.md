@@ -4,6 +4,7 @@
 - [Settings](https://github.com/squidgy617/BrawlInstallerPlugins/wiki/Settings)
 - Guides
     - [Configuring Settings](https://github.com/squidgy617/BrawlInstallerPlugins/wiki/Configuring-Settings)
+    - [Packaging Characters](https://github.com/squidgy617/BrawlInstallerPlugins/wiki/Packaging-Characters)
     - [Managing Characters](https://github.com/squidgy617/BrawlInstallerPlugins/wiki/Managing-Characters)
     - [Managing Costumes](https://github.com/squidgy617/BrawlInstallerPlugins/wiki/Managing-Costumes)
     - [Managing Music](https://github.com/squidgy617/BrawlInstallerPlugins/wiki/Managing-Music)
