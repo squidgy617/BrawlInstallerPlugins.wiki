@@ -4,7 +4,7 @@ This serves as a guide for managing characters in your build using the BrawlInst
 
 To start with this guide, you'll first want to follow the installation instructions on the main page. Afterward, open BrawlCrate and navigate to `Plugins > BrawlInstaller Plugins > Install > Install Character`.
 
-Before starting, you'll also need a BrawlInstaller-compatible character package. You can find some [here](http://forums.kc-mm.com/Gallery/BrawlView.php?ByUserID=28848&Moderated=All). If you'd like to learn more about character packages, including some information on creating your own, you can learn more [here](https://github.com/squidgy617/BrawlInstallerPlugins/wiki/Character-Packages).
+Before starting, you'll also need a BrawlInstaller-compatible character package. You can find some [here](http://forums.kc-mm.com/Gallery/BrawlView.php?ByUserID=28848&Moderated=All). If you'd like to learn more about character packages, including some information on creating your own, you can learn more [here](https://github.com/squidgy617/BrawlInstallerPlugins/wiki/Character-Packages). You can also create character packages [automatically](https://github.com/squidgy617/BrawlInstallerPlugins/wiki/Packaging-Characters).
 
 Note that the plugins documented in this guide will only work for BrawlEx builds like P+Ex. They will not work on non-Ex builds like base Project+.
 
