@@ -17,7 +17,9 @@ Upon opening the `Install Costume` plugin, you are presented with the `Install C
 There are several ID fields on this form. All ID fields allow you to enter the ID or use an [ID Picker](https://github.com/squidgy617/BrawlInstallerPlugins/wiki/Using-ID-Pickers) by clicking the button on the right-hand side. These fields accept either hex values or decimal values, but if you choose to enter hex values, you must ensure they are prefixed with `0x`.
 - **Fighter ID** - The fighter ID of the character you wish to install a costume to. This is the ID that appears on your character's Fighter config file.
 - **Cosmetic ID** - The cosmetic ID, as it appears in files like `sc_selcharacter.pac`, used for the fighter you wish to install the costume to. This is not to be confused with the cosmetic _config_ ID, which is the ID used on the Cosmetic config file of your fighter.
-- **CSS Slot ID** - The CSS slot ID of the character you wish to install a costume to. This is the ID that appears on your character's CSS Slot config file. 
+- **CSS Slot ID** - The CSS slot ID of the character you wish to install a costume to. This is the ID that appears on your character's CSS Slot config file.
+
+If your ID picker doesn't show the character ID you want, you can update it to do so by following the directions in the previously linked ID picker guide. Otherwise, you can use the plugin "Output Fighter Info to Text" to generate a text file with a list of fighter IDs. For more info, see the "Plugins" wiki page.
 
 ***
 
