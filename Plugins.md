@@ -175,7 +175,7 @@ This plugin uses forms with a variety of controls, which are too extensive to de
 
 ***
 
-This plugin uses forms with a variety of controls, which are too extensive to detail here. For more detailed information, [see the guide on managing stages](https://github.com/squidgy617/BrawlInstallerPlugins/wiki/Packaging-Characters).
+This plugin uses forms with a variety of controls, which are too extensive to detail here. For more detailed information, [see the guide on packaging characters](https://github.com/squidgy617/BrawlInstallerPlugins/wiki/Packaging-Characters).
 </details>
 
 </details>
