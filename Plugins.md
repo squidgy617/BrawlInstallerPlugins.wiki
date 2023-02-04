@@ -117,7 +117,7 @@ This plugin allows you to enter a fighter ID for a charater you wish to extract 
 
 After the user has input their selections, the plugin will attempt to gather up all assets and settings for the character within the build set in the user's build path. It will read through various files in the build to achieve this.
 
-After the fighter is successfully extracted, the user will receive a message indicating such, and they can use the extracted character package as they please.
+After the fighter is successfully extracted, the user will receive a message indicating such, and they can use the extracted character package as they please. The user can edit extracted packages using the [Package Character](https://github.com/squidgy617/BrawlInstallerPlugins/wiki/Packaging-Characters) plugin as well.
 
 **NOTE:** Characters extracted with this plugin will only contain assets present in the build, since it is impossible to create new assets for other build types. To work with builds of all settings, missing assets will need to be added manually.
 </details>
@@ -150,7 +150,7 @@ Once all characters have been extracted, the user will receive a message indicat
 
 ***
 
-This plugin uses forms with a variety of controls, which are too extensive to detail here. For more detailed information, [see the guide on managing music](https://github.com/squidgy617/BrawlInstallerPlugins/wiki/Guide:-Managing-Music).
+This plugin uses forms with a variety of controls, which are too extensive to detail here. For more detailed information, [see the guide on managing music](https://github.com/squidgy617/BrawlInstallerPlugins/wiki/Managing-Music).
 </details>
 
 ## Manage Stages
@@ -160,7 +160,7 @@ This plugin uses forms with a variety of controls, which are too extensive to de
 
 ***
 
-This plugin uses forms with a variety of controls, which are too extensive to detail here. For more detailed information, [see the guide on managing stages](https://github.com/squidgy617/BrawlInstallerPlugins/wiki/Guide:-Managing-Stages).
+This plugin uses forms with a variety of controls, which are too extensive to detail here. For more detailed information, [see the guide on managing stages](https://github.com/squidgy617/BrawlInstallerPlugins/wiki/Managing-Stages).
 </details>
 
 </details>
@@ -171,23 +171,11 @@ This plugin uses forms with a variety of controls, which are too extensive to de
 ## Package Character
 **Usage:** Plugins menu > BrawlInstaller Plugins > Package Character
 <details>
-<summary><b>Summary:</b> Guides you through the process of selecting all files and entering all necessary values to create a character package for your fighter, then creates the package at a specified location.</summary>
+<summary><b>Summary:</b> Opens a form that allows you create or edit character packages.</summary>
 
 ***
 
-This plugin allows you to package a character into a .zip file with the correct directory structure to be installed via the "Install Character" plugin. When run, the plugin will give the user various prompts to browse their computer for files for their character such as cosmetics, EX configs, and other character files. If the user does not have the files requested, they can simply select "Cancel" instead of choosing a file, but users should bear in mind that some files, such as EX configs and fighter files, are essential and not supplying them will make the character package not work properly.
-
-All images packaged with the character should be the size they are expected to be in-game, with the exception of franchise icons which will be resized upon character installation.
-
-When selecting multiple files, they will be read into the plugin in the order that you select them in. The plugin will automatically rename cosmetic files such as stock icons, battle portraits, and CSPs to ensure they are in alphabetical order so the installer plugins will order them correctly.
-
-While the character installer plugin attempts to modify files as needed, users should ensure their .pac files are named using the same name as what is listed in the fighter's FighterConfig file.
-
-For CSPs and stock icons, users will be repeatedly prompted to select files. Each set of CSPs or stock icons selected is considered a group and will be color smashed on installation. Once the user has selected all of the image groups they want they may simply respond "No" to the onscreen prompt to move on to the next section.
-
-If the user has Kirby hat files to package with the fighter, they will be prompted to enter a fighter ID for the Kirby hat. This is the fighter ID that the modded Kirby hat is cloned from, so for example if the Kirby hat is based on Lucario's, it should use Lucario's fighter ID of 0x21. As with most ID fields, this prompt accepts both hexadecimal and decimal formats.
-
-After the user has selected all files, they will be prompted to select an output directory and to enter a name for the file. The character package will be output to the directory chosen by the user as "{name}.zip", where {name} is the name the user entered. They will then receive a message indicated successful package creation, and this .zip can be used with the "Install Character" plugin to install the character to a build.
+This plugin uses forms with a variety of controls, which are too extensive to detail here. For more detailed information, [see the guide on managing stages](https://github.com/squidgy617/BrawlInstallerPlugins/wiki/Packaging-Characters).
 </details>
 
 </details>
