@@ -8,7 +8,7 @@ If preferred, you can also use this plugin to edit existing character packages. 
 
 Upon opening the `Package Character` plugin, you will be presented with the `Package Character` form.
 
-![image](https://user-images.githubusercontent.com/25260326/216789074-84529ca0-711f-4070-b971-6c980a14899f.png)
+![image](https://user-images.githubusercontent.com/25260326/216792453-329aefea-c642-4bfe-bdc4-d8ed87ffc49e.png)
 
 _Note: this is the form filled in with a character package. When creating a new one, it will look different._
 
@@ -229,6 +229,12 @@ This section covers the fields used to configure a trophy for your fighter. For 
 This section includes a simple text field where you can type any information that you'd like to have included in a README in the character package.
 
 ![image](https://user-images.githubusercontent.com/25260326/216792020-f61a50f8-8c75-4d0c-a41e-8a4a9e742a84.png)
+
+# Bonus Files
+
+This section includes a simple file list. You can choose click the "Browse" button and select any number of files you'd like, and they will be included with your character package in a "Bonus" folder. Use this to include any extra files you want to allow users to install manually on top of your character package. You could even add a readme file to this file list to explain how the files are used.
+
+![image](https://user-images.githubusercontent.com/25260326/216792493-0dbc09a9-bd7c-45c3-99e3-215b9af511f6.png)
 
 # Conclusion
 
