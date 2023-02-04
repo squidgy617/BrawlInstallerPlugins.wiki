@@ -2,7 +2,7 @@ This serves as a guide to all the fields in the character package form in the Br
 
 To start with this guide, you'll first want to follow the installation instructions on the main page. Afterward, open BrawlCrate and navigate to `Plugins > BrawlInstaller Plugins > Package Character`.
 
-If preferred, you can also use this plugin to edit existing character packages. You can find some [here](http://forums.kc-mm.com/Gallery/BrawlView.php?ByUserID=28848&Moderated=All).
+If preferred, you can also use this plugin to edit existing character packages. You can find some [here](http://forums.kc-mm.com/Gallery/BrawlView.php?ByUserID=28848&Moderated=All). Alternatively, you can extract character packages from a build using the "Extract Character" plugin, which is detailed on the [Plugins](https://github.com/squidgy617/BrawlInstallerPlugins/wiki/Plugins) page of this wiki.
 
 # Package Character Form
 
