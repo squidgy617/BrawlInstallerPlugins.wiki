@@ -14,6 +14,8 @@ _Note: this is the form filled in with a character package. When creating a new 
 
 This form has numerous components, which will be detailed below. Also, every control group here has a caption - if you click the caption, you can expand or collapse the entire group.
 
+![Expanding and Collapsing](https://thumbs.gfycat.com/DimpledGlassDromaeosaur-max-1mb.gif)
+
 Nearly every image on this form also has a corresponding "HD" field, which is intended to be used to include HD versions of the respective cosmetic. At this time, these HD fields are not used, but can be helpful to include for manual installation by users, and eventually the plugins may support automatic installation, so it is wise to include them.
 
 Note that you do not need to fill in every available field on this form or include every possible file. Character packages that are missing some components may still be installed. For instance, if you don't wish to include REMIX cosmetics or a Kirby hat, these things can be skipped. Only include the components you wish to and the components that are necessary for the character to function - unless you want to include everything, of course.
