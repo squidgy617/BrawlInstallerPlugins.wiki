@@ -14,7 +14,7 @@ _Note: this is the form filled in with a character package. When creating a new 
 
 This form has numerous components, which will be detailed below. Also, every control group here has a caption - if you click the caption, you can expand or collapse the entire group.
 
-![Expanding and Collapsing](https://thumbs.gfycat.com/DimpledGlassDromaeosaur-max-1mb.gif)
+![Expand and Collapse](https://user-images.githubusercontent.com/25260326/216802751-f4f5a511-3b8f-474c-9100-39127ff85a9e.gif)
 
 Nearly every image on this form also has a corresponding "HD" field, which is intended to be used to include HD versions of the respective cosmetic. At this time, these HD fields are not used, but can be helpful to include for manual installation by users, and eventually the plugins may support automatic installation, so it is wise to include them.
 
@@ -234,7 +234,7 @@ This section includes a simple text field where you can type any information tha
 
 # Bonus Files
 
-This section includes a simple file list. You can choose click the "Browse" button and select any number of files you'd like, and they will be included with your character package in a "Bonus" folder. Use this to include any extra files you want to allow users to install manually on top of your character package. You could even add a readme file to this file list to explain how the files are used.
+This section includes a simple file list. You can click the "Browse" button and select any number of files you'd like, and they will be included with your character package in a "Bonus" folder. Use this to include any extra files you want to allow users to install manually on top of your character package. You could even add a readme file to this file list to explain how the files are used.
 
 ![image](https://user-images.githubusercontent.com/25260326/216792493-0dbc09a9-bd7c-45c3-99e3-215b9af511f6.png)
 
