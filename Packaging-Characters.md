@@ -8,7 +8,7 @@ If preferred, you can also use this plugin to edit existing character packages. 
 
 Upon opening the `Package Character` plugin, you will be presented with the `Package Character` form.
 
-![image](https://user-images.githubusercontent.com/25260326/216792453-329aefea-c642-4bfe-bdc4-d8ed87ffc49e.png)
+![image](https://user-images.githubusercontent.com/25260326/217980001-2a1688e8-440b-490c-a09a-aec1fdd024df.png)
 
 _Note: this is the form filled in with a character package. When creating a new one, it will look different._
 
@@ -119,9 +119,9 @@ This section lets you customize the replay icons that will be included with your
 
 This section lets you customize the portrait name that will be included with your character package.
 
-![image](https://user-images.githubusercontent.com/25260326/216790474-283a4f59-7f16-4ed2-a7b2-59451b8b8da2.png)
+![image](https://user-images.githubusercontent.com/25260326/217980077-08e063a2-475f-488d-b99b-ac1b6df2c29e.png)
 
-- **Tabs** - This section has multiple tabs. At this time, these are "vBrawl" for vanilla Brawl style portrait names and "PM" for Project M style portrait names.
+- **Tabs** - This section has multiple tabs. At this time, these are "vBrawl" for vanilla Brawl style portrait names, "PM" for Project M style portrait names, and "REMIX" for PMEX REMIX style portrait names.
 
 <p align="center">
 <img src="https://user-images.githubusercontent.com/25260326/216790500-02033b31-97aa-4409-9270-506664b6280f.png">
@@ -149,9 +149,9 @@ This section covers the main files needed for a fighter to function.
 
 This section covers the files used for the core functionality of the character.
 
-![image](https://user-images.githubusercontent.com/25260326/216790708-b421b692-42d8-45a9-806b-3003faa068f6.png)
+![image](https://user-images.githubusercontent.com/25260326/217978116-bfb17cae-f678-4c5f-bd32-184efadfe44f.png)
 
-- **PAC Files** - The list of fighter .pac files that will be used for your character. Use the "Browse" button and select all desired files at once, and ensure the fighter name in their name is correct.
+- **PAC Files** - The list of fighter .pac files that will be used for your character. The `+` and `-` buttons are used to add new entries to the drop down below. This drop down lets you choose between multiple sets of .pac files. If you include multiple sets of .pac files with your fighter, users will be presented an option to choose which version they want to install upon character installation. You can use the `Name` and `Desc` boxes to configure a name and description for the selected file set that will be presented to users when they make this choice. Use the "Browse" button to select all .pac files you would like to include in the selected file set.
 - **Ex Configs** - The list of Ex config .dat files that will be used for your character. Use the "Browse" button to select all desired files at once, and ensure they contain "Fighter", "Cosmetic", "Slot", or "CSSSlot" in their name as appropriate.
 - **Module** - The module .rel file to be used for your character. Supported modules at this time include all Ex modules, plus the following: Marth, Sonic, Lucario, and Pit's patched Project M module.
 
@@ -168,9 +168,9 @@ This section covers the files needed to add a Kirby hat along with your fighter.
 
 This section covers sound and music files to be included with your fighter.
 
-![image](https://user-images.githubusercontent.com/25260326/216790908-3f93175e-5a77-43b0-965a-050fb6475c24.png)
+![image](https://user-images.githubusercontent.com/25260326/217978220-6f220623-a0fc-42e8-b329-6f43e7f1b8aa.png)
 
-- **Soundbank** - The soundbank used by your fighter.
+- **Soundbank** - The soundbank used by your fighter. The `+` and `-` buttons are used to add new entries to the drop down below. This drop down lets you choose between multiple soundbank files. If you include multiple soundbank files with your fighter, users will be presented an option to choose which version they want to install upon character installation. You can use the `Name` and `Desc` boxes to configure a name and description for the selected file option that will be presented to users when they make this choice. Use the "Browse" button to select the desired soundbank file to use for the chosen option.
 - **Victory Theme** - The victory theme that plays on the result screen after a match.
 - **Credits Theme** - The theme that plays during the credits for classic mode. If not included, most builds default to a placeholder.
 
