@@ -8,7 +8,7 @@ Most of the options in this form should be self-explanatory, but this documentat
 
 Upon opening the `Settings` plugin, you will be presented with the `Build Settings` menu.
 
-![image](https://user-images.githubusercontent.com/25260326/213843399-625f7375-9519-43c0-9e25-dac85b225db6.png)
+![image](https://user-images.githubusercontent.com/25260326/217983354-aba1e601-6f68-41da-9a27-6bb3d7884b58.png)
 
 This screen has numerous configurable options. The first thing to note, however, is that every option has a tooltip associated with it. Hover over any labels on the form to see a tooltip explaining what that setting means. This should be sufficient to learn about most of the settings, but if some are still confusing, read on.
 
@@ -33,7 +33,8 @@ The cosmetic settings section contains options related to the cosmetics used in 
 
 - <b>Portrait Name Style</b> - This setting indicates what style of names are displayed on the portraits displayed on the character select screen in your build. This simply determines which style of portrait name will be installed when installing character packages that include multiple styles. If your build does not use any of the listed styles, you should set this to the one that is closest, and ensure any character packages for your build use the same option.
     - <b>vBrawl</b> - The style of portrait names used in vanilla Brawl. ![MenSelchrChrNm 001](https://user-images.githubusercontent.com/25260326/209748226-263c76c2-e095-4de3-8967-d1361e8a64d1.png)
-    - <b>PM</b> - The style of portrait names used in Project M, PMEX REMIX, and some other modern builds. ![MenSelchrChrNm 001](https://user-images.githubusercontent.com/25260326/209748320-b6670734-24a3-43f6-87c9-e06ebf6b0870.png)
+    - <b>PM</b> - The style of portrait names used in Project M and some other modern builds. ![MenSelchrChrNm 001](https://user-images.githubusercontent.com/25260326/209748320-b6670734-24a3-43f6-87c9-e06ebf6b0870.png)
+    - <b>REMIX</b> - The style of portrait names used in PMEX REMIX.
 
 - <b>Stock Icon Install Locations</b> - These settings determine which locations in your build character-specific stock icons will be installed. These are the stock icons that look like the character's head.
     - <b>Character Select</b> - Check this if your build uses stock icons on the character select screen in modes like Classic Mode. When checked, stock icons will be installed to `sc_selcharacter.pac`. For most builds, this should be checked.
