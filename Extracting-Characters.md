@@ -16,7 +16,7 @@ When you select the `Extract Character` plugin you are presented with a simple f
 
 ![image](https://user-images.githubusercontent.com/25260326/219248221-a66fed36-e6e4-419a-8100-3f1f44c8a4f4.png)
 
-Working with this plugin is very simple: just enter the ID for the fighter you'd like to extract in either decimal or hexadecimal format, then click the `Extract` button. If you do not know how to figure out your fighter's ID, try using the `Output Fighter to Text` plugin to generate a `fighter_info.txt` file which contains all Ex fighter IDs in your build. After hitting extract, you will then be presented with the option to choose an output directory, which will be the location the character package is extracted to.
+Working with this plugin is very simple: just enter the ID for the fighter you'd like to extract in either decimal or hexadecimal format, then click the `Extract` button. If you do not know how to figure out your fighter's ID, try using the `Output Fighter to Text` plugin to generate a `fighter_info.txt` file which contains all Ex fighter IDs in your build. If you're using a hex value, make sure it begins with `0x`. After hitting extract, you will then be presented with the option to choose an output directory, which will be the location the character package is extracted to.
 
 Once you've chosen a directory, you will see some progress bars and should ultimately get a message indicating a success.
 
