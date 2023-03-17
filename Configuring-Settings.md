@@ -8,7 +8,7 @@ Most of the options in this form should be self-explanatory, but this documentat
 
 Upon opening the `Settings` plugin, you will be presented with the `Build Settings` menu.
 
-![image](https://user-images.githubusercontent.com/25260326/217983354-aba1e601-6f68-41da-9a27-6bb3d7884b58.png)
+![image](https://user-images.githubusercontent.com/25260326/225783554-e07626b8-3dc1-4ac2-886b-9b4a3cf26189.png)
 
 This screen has numerous configurable options. The first thing to note, however, is that every option has a tooltip associated with it. Hover over any labels on the form to see a tooltip explaining what that setting means. This should be sufficient to learn about most of the settings, but if some are still confusing, read on.
 
@@ -43,6 +43,10 @@ The cosmetic settings section contains options related to the cosmetics used in 
     - <b>Rotation Mode</b> - Check this if your build uses stock icons to display characters in modes like Rotation Mode. When checked, stock icons will be installed to `StockFaceTex.brres`. For most builds, this should be checked.
     - <b>Battle UI</b> - Check this if your build uses character-specific stock icons during a match. When checked, stock icons will be installed to `info.pac`. On most modern builds, this should be checked, but for builds like PMEX REMIX and vanilla-style builds, this should be unchecked.
 
+- **Install Portrait Names** - Whether or not to install the names that appear on character portraits on the CSS. For most builds, this should be checked, but for Project+ builds, this should be unchecked.
+- **Install BP Names** - Whether or not to install the names that appear on the UI during battle. For most modern builds, this should be unchecked.
+- **Install Single Player Cosmetics** - Whether or not to install cosmetics (franchise icons and BP names) to single-player modes such as training and classic mode. For most builds, this should be checked.
+- **Install CSS Icon Names** - Whether or not to install the names that appear on the icons on the CSS. For vBrawl and PM-style builds, this should usually be checked. For other builds, it should usually be unchecked.
 - <b>Franchise Icon Size</b> - The number in this field determines the height and width of franchise icons displayed behind the character portraits on the character select screen. In most builds, this should be `64`, but for Project+ and P+Ex, it should be `128`.
 
 ### Custom Stage Lists
