@@ -34,6 +34,17 @@ This plugin allows you to select the files for a Brawl character packaged in a .
 
 </details>
 
+## Install Cosmetics
+**Usage:** Plugins menu > BrawlInstaller Plugins > Install > Install Cosmetics
+<details>
+<summary><b>Summary:</b> Allows you to select cosmetics and install them into your build for an existing fighter.</summary>
+
+***
+
+This plugin installs cosmetics into a build and makes the necessary changes to add them for an existing fighter. This plugin works exactly like the `Install Costume` plugin, but doesn't make changes to .pac files or Ex configs. A detailed breakdown on how to use the costume plugin and what it does can be found [here](https://github.com/squidgy617/BrawlInstallerPlugins/wiki/Managing-Costumes).
+
+</details>
+
 ## Install Costume
 **Usage:** Plugins menu > BrawlInstaller Plugins > Install > Install Costume
 <details>
@@ -73,6 +84,17 @@ Once the franchise icons are installed in all locations, the user will receive a
 ***
 
 This plugin allows you to enter a fighter ID for a character you wish to uninstall from your build. A detailed breakdown on how to use this plugin and what it does can be found [here](https://github.com/squidgy617/BrawlInstallerPlugins/wiki/Managing-Characters#uninstalling-characters).
+</details>
+
+## Uninstall Cosmetics
+**Usage:** Plugins menu > BrawlInstaller Plugins > Uninstall > Uninstall Cosmetics
+<details>
+<summary><b>Summary:</b> Allows you to uninstall the cosmetics for a selected costume from a fighter of your choosing.</summary>
+
+***
+
+This plugin uninstalls cosmetics from a build and makes the necessary changes to remove them for an existing fighter. This plugin works exactly like the `Uninstall Costume` plugin, but doesn't make changes to .pac files or Ex configs. A detailed breakdown on how to use the costume plugin and what it does can be found [here](https://github.com/squidgy617/BrawlInstallerPlugins/wiki/Managing-Costumes).
+
 </details>
 
 ## Uninstall Costume
