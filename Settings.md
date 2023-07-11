@@ -4,6 +4,8 @@ BrawlInstaller supports a variety of different builds by allowing users to custo
 
 After [configuring settings](https://github.com/squidgy617/BrawlInstallerPlugins/wiki/Configuring-Settings), a settings.ini file is generated that the BrawlInstaller plugins use to determine various behaviors. This settings.ini is stored in the root folder of the user's build directory.
 
+Note that any settings in `settings.ini` that contain your build path in them will be saved with the build path replaced with `{buildPath}`. Paths outside of the build will not save in this manner.
+
 The settings currently supported by the BrawlInstaller plugins are as follows:
 - **rspLoading** - [*Values: true, false*] : Whether or not the build uses RSP (result-screen portrait) loading. If this is set to `true`, character select portraits will not be installed to the build's `sc_selcharacter.pac`, and will instead only be installed as result-screen portraits in `/pf/menu/common/char_bust_tex/`.
 - **cssIconStyle** - [*Values: P+, PM, REMIX, vBrawl*] : The style of CSS icon that will be installed into your build. When installing a character package, the plugin will attempt to find a CSS icon that matches your preferred style. If one cannot be found, CSS icon installation will be skipped and must be performed manually.
