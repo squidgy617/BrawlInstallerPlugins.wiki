@@ -34,13 +34,13 @@ For this guide, we wish to add a new entry, so click the `Add` button in the bot
 
 ## Edit Stage
 
-![The Edit Stage window](https://user-images.githubusercontent.com/25260326/205823469-88729128-c57a-470c-9f07-c041174d33bb.png)
+![The edit stage window](https://github.com/squidgy617/BrawlInstallerPlugins/assets/25260326/13283944-879e-4cef-bbb4-bba890e58c7e)
 
 _Note: This window will look different for you upon first opening._
 
 The stage editor allows you to edit the stage you selected on the previous form, or to add a whole new stage. This lets you manage all of the components of a stage slot, such as the cosmetics associated with it, alt stages, and their parameters.
 
-First, you'll notice the cosmetics panel. This has sections for the stage preview, stage name, and stage icon images, along with `Import` buttons for each. If you click the import buttons and select a .png file, these files will be imported into your build upon saving. If you're adding a new stage, they will be added and associated with the new stage slot. If you're editing an existing one, they will replace the existing cosmetics.
+First, you'll notice the cosmetics panel. This has sections for the stage preview, stage name, and stage icon images, along with `Import` buttons for each. It also has **optional** fields for stage replay icons and stats, if your build uses them. Note that replay icons won't work for custom stage slots! If you click the import buttons and select a .png file, these files will be imported into your build upon saving. If you're adding a new stage, they will be added and associated with the new stage slot. If you're editing an existing one, they will replace the existing cosmetics.
 
 Below, you will see sections for the alt layout name, franchise icon, and game icon images. The alt layout name is what appears above your stage on the stage select screen, indicating what layout the R-alt stage has. The franchise icon is the logo for the franchise the stage is from, and the game icon is the title card representing the game the stage is from. All of these feature drop down lists that allow you to select images that already exist in your build. For the franchise icon and game icon, you can select the `Add` buttons to import new icons into your build, which will be imported into your build on save. Doing so will only affect the selected stage entry - they will not replace the icons for any already existing stages.
 
@@ -58,6 +58,8 @@ To the right is the parameters section. Here you will see several controls.
 For this guide, we wish to add everything necessary for our QBert stage. Click the import buttons under the stage preview, name, and icon, and select the appropriate images from the QBert stage files you downloaded earlier. We don't have an alternate stage layout, so leave the `Alt Layout Name` as the entry `00`.
 
 For the franchise icon and game icon, click the `Add` buttons underneath each, and once again select the appropriate files. Both dropdowns should update automatically.
+
+You don't need to add a replay icon or stats. Since this is a new stage slot, a replay icon won't work anyway, and most builds don't use stage stats.
 
 In the parameters section, click the `Import Params` button. Select the `Qbert.param` file. This will automatically add it as an entry to the list, fill in some of the fields, and enable the controls.
 
