@@ -28,7 +28,7 @@ The `File Differences` form allows you to view all the changes from the base fil
     - **Status** - The change that was made to the node from the base file to the altered file. There are several statuses:
         - **Modified** - The node was altered in some way between the base file and altered file.
         - **Added** - The node did not exist in the base file, but did exist in the altered file.
-        - **Removed** - The existed in the base file, but did not exist in the altered file.
+        - **Removed** - The node existed in the base file, but did not exist in the altered file.
     - **Force Add** - By default, when changes are applied, any nodes that were added or modified will search for a matching node in the file, and if one is found, they will replace it. If this option is checked, the selected node will *always* be added instead of replacing, even if a match is found.
     - **Color Smash Note** - If a texture is part of a color smash group, a note will be present indicating such and listing what texture it shares data with.
     - **Image Preview** - Some texture nodes will display an image preview of the texture from the altered file.
