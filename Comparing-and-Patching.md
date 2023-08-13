@@ -1,5 +1,7 @@
 This serves as a guide for using the `Compare Files` and `Apply File Patch` plugins in the BrawlInstaller plugin suite.
 
+These plugins allow you to compare files to see their differences and then create patches that can be installed without affecting other components of your build.
+
 # Comparing Files
 
 To start with this guide, you'll first want to follow the installation instructions on the main page. Afterward, open BrawlCrate and navigate to `Plugins > BrawlInstaller Plugins > Files > Compare Files`.
