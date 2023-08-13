@@ -1,4 +1,4 @@
-This serves as a guide for using the `Compare Files` and `Apply Patch` plugins in the BrawlInstaller plugin suite.
+This serves as a guide for using the `Compare Files` and `Apply File Patch` plugins in the BrawlInstaller plugin suite.
 
 # Comparing Files
 
@@ -16,7 +16,7 @@ Once the comparison is complete, a new window will populate - the **File Differe
 
 # File Differences Form
 
-![image](https://github.com/squidgy617/BrawlInstallerPlugins/assets/25260326/43862df1-3a77-450b-994a-e811e56ed566)
+![image](https://github.com/squidgy617/BrawlInstallerPlugins/assets/25260326/a4e58a89-fe80-4dbe-b759-3fad9de06ad8)
 
 The `File Differences` form allows you to view all the changes from the base file to the altered file, select which changes you want to keep, and then either apply those changes or save them as a patch file. It has the following components:
 - **Node View** - A list on the left-hand side that displays all of the **nodes** that were found in the altered file to be different from nodes in the base file. When selected, the `Node Info` pane will display information about the node and what changes were made to it in the altered file.
@@ -29,7 +29,9 @@ The `File Differences` form allows you to view all the changes from the base fil
         - **Modified** - The node was altered in some way between the base file and altered file.
         - **Added** - The node did not exist in the base file, but did exist in the altered file.
         - **Removed** - The node existed in the base file, but did not exist in the altered file.
+        - **Folder** - Nodes that are strictly folders and have no real properties of their own will display this status.
     - **Force Add** - By default, when changes are applied, any nodes that were added or modified will search for a matching node in the file, and if one is found, they will replace it. If this option is checked, the selected node will *always* be added instead of replacing, even if a match is found.
+    - **Replace All Contents** - Only available on container nodes. When selected, if a match for the node is found, *all* content of the node being patched will be replaced by the new node and its children, rather than the child nodes getting patched individually. This option should only be picked if you wish to entirely replace a container rather than modify its contents individually.
     - **Color Smash Note** - If a texture is part of a color smash group, a note will be present indicating such and listing what texture it shares data with.
     - **Image Preview** - Some texture nodes will display an image preview of the texture from the altered file.
 - **Apply to Base File** - Click this button to immediately apply any of the selected changes to the base file used for comparison.
@@ -42,15 +44,15 @@ When you check or uncheck a node that contains other nodes, all of its child nod
 
 If you select `Apply to Base File`, the form will close and a progress bar will appear while the changes are applied to your base file. Any nodes that were checked will have their changes applied - so for example, if you have a node with a `Removed` status checked in your node view, then when the patch is applied that node will be removed from the base file. Once the patch is completed, you will have the opportunity to review the changes. If everything looks good, you can simply save the file to keep the changes. If you don't like what was changed, you can close the file without saving. Regardless, any files in your default build path are automatically backed up by the program when they are patched.
 
-If you select `Save as...`, you will be presented with a prompt to save your changes to a `.bpatch` file. Just like when applying changes, any nodes that are checked will be included in the file, just as they appear in this form. You can then use the `Apply Patch` plugin to apply the changes from the patch file at any time.
+If you select `Save as...`, you will be presented with a prompt to save your changes to a `.filepatch` file. Just like when applying changes, any nodes that are checked will be included in the file, just as they appear in this form. You can then use the `Apply Patch` plugin to apply the changes from the patch file at any time.
 
 # Applying Patches
 
-If you've created a `.bpatch` file using the `Compare Files` plugin, or you had a `.bpatch` file shared with you by someone, you can use that file to apply the changes from it to a file at any time. To do so, navigate to `Plugins > BrawlInstaller Plugins > Files > Apply Patch`. You will immediately be asked to select a `.bpatch` file, then to select the file you wish to apply the changes to.
+If you've created a `.filepatch` file using the `Compare Files` plugin, or you had a `.filepatch` file shared with you by someone, you can use that file to apply the changes from it to a file at any time. To do so, navigate to `Plugins > BrawlInstaller Plugins > Files > Apply File Patch`. You will immediately be asked to select a `.filepatch` file, then to select the file you wish to apply the changes to.
 
 Once you've made your selections, the **Patch Contents** form will display.
 
-![image](https://github.com/squidgy617/BrawlInstallerPlugins/assets/25260326/d18452e5-650b-4531-b998-bd5642b699de)
+![image](https://github.com/squidgy617/BrawlInstallerPlugins/assets/25260326/db54cd85-4b53-492f-a3d7-7e8d009de9de)
 
 The `Patch Contents` form is nearly identical to the `File Differences` form. The only notable differences are that it does not have the `Save as...` button and the `Apply to Base File` button is replaced with a simple `Apply Changes` button.
 
