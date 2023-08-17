@@ -12,12 +12,12 @@ Note that the costume plugins rely on builds containing Ex configs (used in Braw
 
 Upon opening the `Install Costume` plugin, you are presented with the `Install Costume Prompt`. 
 
-![image](https://user-images.githubusercontent.com/25260326/210120433-3c959c54-f104-497e-8809-8f7fba7fd72b.png)
+![image](https://github.com/squidgy617/BrawlInstallerPlugins/assets/25260326/a8157a75-e86b-4d63-8e04-7bffb2aa3ea1)
 
 There are several ID fields on this form. All ID fields allow you to enter the ID or use an [ID Picker](https://github.com/squidgy617/BrawlInstallerPlugins/wiki/Using-ID-Pickers) by clicking the button on the right-hand side. These fields accept either hex values or decimal values, but if you choose to enter hex values, you must ensure they are prefixed with `0x`.
 - **Fighter ID** - The fighter ID of the character you wish to install a costume to. This is the ID that appears on your character's Fighter config file.
 - **Cosmetic ID** - The cosmetic ID, as it appears in files like `sc_selcharacter.pac`, used for the fighter you wish to install the costume to. This is not to be confused with the cosmetic _config_ ID, which is the ID used on the Cosmetic config file of your fighter.
-- **CSS Slot ID** - The CSS slot ID of the character you wish to install a costume to. This is the ID that appears on your character's CSS Slot config file.
+- **CSS Slot ID/MASQ ID** - The CSS slot ID or MASQ ID of the character you wish to install a costume to. For Ex builds, this is the ID that appears on your character's CSS Slot config file. For builds that use masquerade files, this is the ID that appears on their masquerade file.
 
 If your ID picker doesn't show the character ID you want, you can update it to do so by following the directions in the previously linked ID picker guide. Otherwise, you can use the plugin "Output Fighter Info to Text" to generate a text file with a list of fighter IDs. For more info, see the "Plugins" wiki page.
 
@@ -32,6 +32,7 @@ These fields are as follows:
 - **BPs** - This represents the battle portraits, or BPs, that will be installed with your costume.
 - **Stocks** - These are the stock icons that will be installed with your costume.
 - **PAC Files** - The `.pac` files associated with your costume. These are the actual files used by the game for your costume in a match. This includes the basic .pac file for the costume (e.g. FitSonic00.pac), but also any extra .pac files associated with that costume (e.g. FitSonicEtc00.pac, FitSonicEntry00.pac).
+- **Update Configs** - If this box is checked, entries will be added to the character's CSSSlotConfig/Masquerade file. Typically you'd only uncheck this for characters who share a config, such as Wario-Man or Giga Bowser.
 
 ***
 
@@ -115,9 +116,9 @@ Once you've finished this, you're done! You should be able to see your costume i
 
 Uninstalling costumes is very simple. To start, navigate to `Plugins > BrawlInstaller Plugins > Uninstall > Uninstall Costume`. You'll be presented with the `Uninstall Costume` prompt.
 
-![image](https://user-images.githubusercontent.com/25260326/210125891-3e21f5c7-38d3-45f2-b713-843f58827921.png)
+![image](https://github.com/squidgy617/BrawlInstallerPlugins/assets/25260326/4b0f8bb9-3350-4ca2-8fed-260b808ef9e2)
 
-Just like installing costumes, this prompt has three ID fields again. These are filled in exactly the same way as installing a costume. When you click "Uninstall", you will be presented with a simplified version of the costume select form.
+Just like installing costumes, this prompt has three ID fields again. These are filled in exactly the same way as installing a costume. The "Update Configs" checkbox here toggles whether or not entries will be removed from the character's CSSSlotConfig/Masquerade file, and like with the installer form, is typically only used for characters who share configs. When you click "Uninstall", you will be presented with a simplified version of the costume select form.
 
 ![image](https://user-images.githubusercontent.com/25260326/210125961-9dcf67fa-6213-40b8-b9e8-423204a478c4.png)
 
