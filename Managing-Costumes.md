@@ -32,7 +32,7 @@ These fields are as follows:
 - **BPs** - This represents the battle portraits, or BPs, that will be installed with your costume.
 - **Stocks** - These are the stock icons that will be installed with your costume.
 - **PAC Files** - The `.pac` files associated with your costume. These are the actual files used by the game for your costume in a match. This includes the basic .pac file for the costume (e.g. FitSonic00.pac), but also any extra .pac files associated with that costume (e.g. FitSonicEtc00.pac, FitSonicEntry00.pac).
-- **Update Configs** - If this box is checked, entries will be added to the character's CSSSlotConfig/Masquerade file. Typically you'd only uncheck this for characters who share a config, such as Wario-Man or Giga Bowser.
+- **Update Config** - If this box is checked, entries will be added to the character's CSSSlotConfig/Masquerade file. Typically you'd only uncheck this for characters who share a config, such as Wario-Man or Giga Bowser.
 
 ***
 
@@ -118,7 +118,7 @@ Uninstalling costumes is very simple. To start, navigate to `Plugins > BrawlInst
 
 ![image](https://github.com/squidgy617/BrawlInstallerPlugins/assets/25260326/4b0f8bb9-3350-4ca2-8fed-260b808ef9e2)
 
-Just like installing costumes, this prompt has three ID fields again. These are filled in exactly the same way as installing a costume. The "Update Configs" checkbox here toggles whether or not entries will be removed from the character's CSSSlotConfig/Masquerade file, and like with the installer form, is typically only used for characters who share configs. When you click "Uninstall", you will be presented with a simplified version of the costume select form.
+Just like installing costumes, this prompt has three ID fields again. These are filled in exactly the same way as installing a costume. The "Update Config" checkbox here toggles whether or not entries will be removed from the character's CSSSlotConfig/Masquerade file, and like with the installer form, is typically only used for characters who share configs. When you click "Uninstall", you will be presented with a simplified version of the costume select form.
 
 ![image](https://user-images.githubusercontent.com/25260326/210125961-9dcf67fa-6213-40b8-b9e8-423204a478c4.png)
 
