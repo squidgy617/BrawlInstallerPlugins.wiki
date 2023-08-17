@@ -59,12 +59,12 @@ Casing matters here, too. If one file is all caps and its corresponding Etc is n
 
 This next form is quite simple. You're presented with a form that displays the fighter's portrait and several controls.
 
-![image](https://user-images.githubusercontent.com/25260326/210121676-ac9d8a77-4253-4e5b-8474-d08bfd2db5fa.png)
+![image](https://github.com/squidgy617/BrawlInstallerPlugins/assets/25260326/f49af6a1-0ec7-4d83-a5ed-c478b6df2ad3)
 
 Here are the components of this form:
 - **Portrait** - A portrait of the costume, so you can tell what you're doing.
 - **Arrow Buttons** - Arrow buttons on the left and right of the form that allow you to cycle through the character's costumes.
-- **Starting ID** - A dropdown with a list of available costume IDs for this fighter. These costume IDs matter internally for certain characters such as Zelda and Sheik, whose costumes need to correspond to one another by ID. The ID chosen in this box will be the ID of the first costume you are importing, and any subsequent costumes imported will use the next available ID. This value defaults to whatever the lowest available ID is, so unless you want to do something specific, you don't need to change it.
+- **Starting ID** - A dropdown with a list of available costume IDs for this fighter. These costume IDs matter internally for certain characters such as Zelda and Sheik, whose costumes need to correspond to one another by ID. The ID chosen in this box will be the ID of the first costume you are importing, and any subsequent costumes imported will use the next available ID. This value defaults to whatever the lowest available ID is, so unless you want to do something specific, you don't need to change it. If you want to force the costume to use an unlisted ID, you can enter the ID manually in hex or decimal format.
 - **Insert Before** - Clicking this button inserts your new costume so it will appear _before_ the costume currently displaying on the form.
 - **Insert After** - Clicking this button inserts your new costume so it will appear _after_ the costume currently displaying on the form.
 - **Replace** - Clicking this button will replace the costume currently displaying on the form with your new costume.
