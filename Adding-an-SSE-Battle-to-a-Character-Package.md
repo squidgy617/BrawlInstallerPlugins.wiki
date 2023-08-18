@@ -44,4 +44,52 @@ _This battle is against a fighter configured with ID 0xB8. If the fighter's ExCo
 
 As long as you follow this simple rule and check a specific box when creating your build patch (see below), your character's IDs should be updated appropriately during installation.
 
+# Creating File Patches
+Once your files are all in order, it's time to start preparing the patch. Before you start configuring the build patch, you want to create file patches for any files that you **modified** from an existing build or from the vanilla game. You don't need to do this for brand-new files your mod will add. For adding an SSE battle, this most likely means you're just creating a patch for one of the SSE level `.pac` files.
+
+For this example, I've made a modification to `040001.pac` from the vanilla game. So, I will go to `Plugins > BrawlInstaller Plugins > Files > Compare Files`. For the first prompt, I select the original `040001.pac` from the vanilla game. For the second prompt, I select my modified `040001.pac`. After doing so, a form appears, which allows you to pick and choose what changes you want to include in your patch.
+
+![image](https://github.com/squidgy617/BrawlInstallerPlugins/assets/25260326/1dadaa70-e657-4c33-8e5c-fbd292dab02a)
+
+For this example, I know my modifications were adding the jump bone `to_x` and the door `Door [1]`, so I check the boxes for these two nodes. I know that when someone installs my mod, I want these two items to _always_ be added, because I don't want to overwrite any other custom doors they might have, so I check the **Force Add** box for both of them.
+
+Once your selections are made, click `Save as...` and save it to a location you'll remember.
+
 # Creating the Build Patch
+Next, it's time to create the build patch. Creating a build patch involves taking all of the patches you've made and all the files you've added and noting down the paths within a build they should be applied to so that they can be installed correctly.
+
+To create your build patch, select `Plugins > BrawlInstaller Plugins > Files > Create Build Patch`. A form will appear.
+
+![image](https://github.com/squidgy617/BrawlInstallerPlugins/assets/25260326/919d0601-4d4e-437f-8dd2-09a793c8446f)
+
+On this form, you will want to add entries for each patch and/or file you wish to include in your mod. We'll start with the patch. As mentioned in the previous step, I modified the file `040001.pac` for my mod, and I created a patch from those modifications called `040001.filepatch`. So I create a new entry in my build patch by clicking the `+` button. For the `Patch File` field I choose my `040001.filepatch`, and for the `File` field I choose `040001.pac`. By filling in both fields, I ensure that if the file can't be found, my modded file will still be installed. 
+
+Once I've done this, I need to make sure the installer can find these files. In my build, and the vanilla game, `040001.pac` is located in `\pf\stage\adventure`, so in the `Path` field I enter `\pf\stage\adventure\040001.pac`. This indicates that the plugin should search for the file at that location, and if it is found, patch it - otherwise, it will install the file from the `File` field at that location instead.
+
+For this entry, I decide to uncheck `Overwrite file if it exists`, because I don't really have any reason to overwrite since I included a patch, but it doesn't really matter either way because the patch will always take priority over the file.
+
+The rest of my files are brand-new files, so I don't have any patches for them. So, for each of them, I simply add a new entry, fill in the `Path` and `File` fields, but leave the `Patch File` field blank. For these files, you can decide whether you want them to overwrite or not.
+
+The only other file to worry about is any file that had fighter IDs. As mentioned in the section on setting fighter IDs, the plugin will automatically try to adjust IDs during installation. My added file `049001.pac` contains a fight against my new character, so for that file I already had to set the IDs to match my fighter's configs. As such, for this file's entry, I check the box `Update fighter IDs`. This makes it so that, during installation, the plugin will check the file for any fighter, slot, CSS slot, or cosmetic IDs, and adjust them accordingly.
+
+Once you've finished your build patch, click `Save as...` and save the patch to a location you'll remember.
+
+# Character Package
+Once you've made your build patch, it's time to add it to the character package. Open your package in the [Package Character](https://github.com/squidgy617/BrawlInstallerPlugins/wiki/Packaging-Characters) plugin and look toward the bottom of the form for the `Build Patch` section.
+
+![image](https://github.com/squidgy617/BrawlInstallerPlugins/assets/25260326/b5f0a6c2-2bf0-4b5f-8dcd-cac6a1efdf0a)
+
+Here you can select any number of build patches. The description box will set a description for the currently selected build patch. This description is displayed to the user when installing your character, so it's a good idea to try and describe what the patch does so they can make an informed decision.
+
+The other thing to check is the door ID of your package.
+
+![image](https://github.com/squidgy617/BrawlInstallerPlugins/assets/25260326/2635947c-016b-4b29-8697-f7fffaca2a46)
+
+The door ID determines the unlock condition for the character. If left blank, the character will be unlocked according to the user's build settings, but if you enter a door ID here, the character will only be unlocked once that door is used. For my character, the final door ID was `04900102`, so I set this field to `0x04900102`, meaning the character will only be unlocked once the Vs. battle is complete. For full details on door IDs, see Kapedani's guide linked at the top of this one.
+
+Once you've made your changes, save the package to your desired location.
+
+# Conclusion
+That's it! If you've followed all the steps here, users should be prompted to install your patch when installing the character, and in doing so should find your SSE changes where you expect them to.
+
+And remember, this isn't the only thing you can do with build patches - you can include patches for virtually any file that can be read by BrawlCrate. Feel free to experiment with the different kinds of changes you might wish to include in a character package!
