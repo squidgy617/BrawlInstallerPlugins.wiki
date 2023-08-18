@@ -108,5 +108,6 @@ Whenever a file is being searched, nodes that are considered containers will als
 Some nodes are treated slightly differently from the norm. Here's a breakdown of these special cases.
 - **MDL0Nodes** are typically treated as a standalone node, but if their children consist **only** of a `Definitions` and `Bones` folder, they will be treated as a container.
 - For any node with a **BoneIndex**, when modified with a patch, the plugin will check if the BoneIndex is unique. If it is not, it will be incremented until it is, ensuring all BoneIndexes are unique.
+- If a node is part of a build patch on a file with `Update fighter IDs` selected and is installed with a character package, it will be checked for properties named `FighterID`, `SlotID`, `CosmeticID`, or `CSSSlotID`, and if a match is found, it will be updated to match the ID chosen for the character being installed.
 
 </details>
