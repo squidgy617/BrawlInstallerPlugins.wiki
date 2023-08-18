@@ -79,6 +79,11 @@ When a patch is applied, the plugin takes all of the nodes included in the patch
 
 ## Containers
 At this time, the following nodes are considered containers:
+
+<details>
+
+<summary><b>Containers</b></summary>
+
 - ARCNode
 - BRRESNode
 - BLOCNode
@@ -87,6 +92,15 @@ At this time, the following nodes are considered containers:
 - TyDataListNode
 - GDORNode
 - MDL0GroupNode
+- ItmFreqNode
+- ItmTableGroupNode
+- GIB2Node
+- GMOVNode
+- GET1Node
+- GLK2Node
+- GNDVNode
+
+</details>
 
 Whenever a file is being searched, nodes that are considered containers will also have their children searched. If a patch including a container node is applied to a build, if a match for the container is found, the properties of the container will be updated instead of the node being replaced wholesale.
 
