@@ -63,3 +63,36 @@ Note that all of the information displayed on this form is based on the patch *a
 Just like the `File Differences` form, any options you select here will be included when you apply the changes. The behavior is exactly the same as that of the `File Differences` form. If two nodes are not actually different between the patch and your chosen file, no change will occur for that node.
 
 Once you've made your selections, you can click `Apply Changes`, and a progress bar will display while the changes from the patch are applied to your chosen file. Afterward, you can review your changes and save the file if you like them, or close without saving to discard the changes.
+
+# How does it work?
+<details>
+
+<summary>Click here for a detailed breakdown of how these plugins work.</summary>
+
+## Comparison
+When comparing files, the top-level nodes for both files are gathered up. Additionally, any nodes that are considered **containers** will have their children gathered as well. For each node gathered from the altered file, the gathered nodes from the original file are searched for any nodes with a matching **TreePath** - which is basically a string containing the node and all of its parent nodes (so for example, a node named `Child` that is a child of a node named `Parent` would have a TreePath of `Parent/Child`). If a match is found, the MD5 checksums of the nodes are compared. If they do not match, the node is considered modified, and it is included in the patch. Whether the MD5 matches or not, the node is then removed from consideration for future searches - this way multiple nodes can have the same TreePath and will still be detected correctly.
+
+At the end of the comparison, if a node was found to exist in the altered file that did not exist in the base file, the node is considered *added* and is included in the patch. If a node was found to exist in the base file that did not exist in the altered file, the node is considered *removed* and is flagged for removal in the patch.
+
+## Application
+When a patch is applied, the plugin takes all of the nodes included in the patch and searches for any matches in the file being patched. Like with comparisons, they are searched based on the node's TreePath. If a match is found and the node is considered *modified* or *added*, the changes from the node in the patch are applied to the node in the file being patched. If no match is found, the node from the patch is added to the file as a new node. If a node is marked for removal and is found in the file being patched, the node is removed from the file.
+
+## Containers
+At this time, the following nodes are considered containers:
+- ARCNode
+- BRRESNode
+- BLOCNode
+- BRESGroupNode
+- TyDataNode
+- TyDataListNode
+- GDORNode
+- MDL0GroupNode
+
+Whenever a file is being searched, nodes that are considered containers will also have their children searched. If a patch including a container node is applied to a build, if a match for the container is found, the properties of the container will be updated instead of the node being replaced wholesale.
+
+## Special Cases
+Some nodes are treated slightly differently from the norm. Here's a breakdown of these special cases.
+- **MDL0Nodes** are typically treated as a standalone node, but if their children consist **only** of a `Definitions` and `Bones` folder, they will be treated as a container.
+- For any node with a **BoneIndex**, when modified with a patch, the plugin will check if the BoneIndex is unique. If it is not, it will be incremented until it is, ensuring all BoneIndexes are unique.
+
+</details>
