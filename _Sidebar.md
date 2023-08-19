@@ -10,4 +10,8 @@
     - [Managing Costumes](https://github.com/squidgy617/BrawlInstallerPlugins/wiki/Managing-Costumes)
     - [Managing Music](https://github.com/squidgy617/BrawlInstallerPlugins/wiki/Managing-Music)
     - [Managing Stages](https://github.com/squidgy617/BrawlInstallerPlugins/wiki/Managing-Stages)
+    - [Comparing and Patching](https://github.com/squidgy617/BrawlInstallerPlugins/wiki/Comparing-and-Patching)
+    - [Build Patches](https://github.com/squidgy617/BrawlInstallerPlugins/wiki/Build-Patches)
     - [Using ID Pickers](https://github.com/squidgy617/BrawlInstallerPlugins/wiki/Using-ID-Pickers)
+- Advanced Guides
+    - [Adding an SSE Battle to a Character Package](https://github.com/squidgy617/BrawlInstallerPlugins/wiki/Adding-an-SSE-Battle-to-a-Character-Package)
