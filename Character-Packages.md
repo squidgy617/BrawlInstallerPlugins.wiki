@@ -32,6 +32,7 @@ The following settings are supported by the FighterSettings.txt file:
 - **jigglypuffSfxIds** - [*Values : a comma-separated list of four SFX IDs in hex format*] : The SFX IDs used in the code `Jigglypuff Clone Rollout SFX Fix [codes, DesiacX]`
 - **bowserBoneId** - [*Values : a bone ID in hex format*] : The bone ID used in the code `Bowser Clone Fire Breath Bone Fix [KingJigglypuff]`
 - **trophyId** - [*Values : a trophy ID in hex format*] : The ID of the trophy that will be assigned to the character when they are installed. This is meant to be used if you wish to assign your character a trophy that already exists in the game rather than give them an entire new trophy. If you are setting up a new trophy, do not set this.
+- **doorId** - [*Values : a Subspace door ID in hex format*] : The ID of the door that must be passed through for the character to be unlocked in SSE mode. If left blank, character will be unlocked per conditions specified in build settings. In hex, this ID should match the GDOR ID displayed in BrawlCrate (e.g. a GDOR ID of `4900102` should be written here as `0x4900102`)
 
 # TrophySettings.txt
 
