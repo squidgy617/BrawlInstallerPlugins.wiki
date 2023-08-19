@@ -203,6 +203,51 @@ This plugin uses forms with a variety of controls, which are too extensive to de
 </details>
 
 <details>
+<summary><h1>File Plugins</h1></summary>
+
+## Apply File Patch
+**Usage:** Plugins menu > BrawlInstaller Plugins > Files > Apply File Patch
+<details>
+<summary><b>Summary:</b> Allows you to select a .filepatch file and apply it to a file of your choosing.</summary>
+
+***
+
+This plugin allows you to apply a patch to a file in order to make changes to it without replacing the file in its entirety. You can find more information in the [guide on comparing and patching files](https://github.com/squidgy617/BrawlInstallerPlugins/wiki/Comparing-and-Patching#applying-patches).
+</details>
+
+## Compare Files
+**Usage:** Plugins menu > BrawlInstaller Plugins > Files > Compare Files
+<details>
+<summary><b>Summary:</b> Allows you to select two files and compare the differences between them, then either apply those differences to one of the files or export them as a .filepatch.</summary>
+
+***
+
+This plugin can perform a variety of different tasks that are too extensive to detail here. For more information, see the guide on [comparing and patching files](https://github.com/squidgy617/BrawlInstallerPlugins/wiki/Comparing-and-Patching#comparing-files).
+</details>
+
+## Create Build Patch
+**Usage:** Plugins menu > BrawlInstaller Plugins > Files > Create Build Patch
+<details>
+<summary><b>Summary:</b> Populates a form that allows you to edit .buildpatch files or create new ones, then save them to a desired location.</summary>
+
+***
+
+This plugin uses a form with a variety of controls too extensive to detail here. For more information, see the guide on [build patches](https://github.com/squidgy617/BrawlInstallerPlugins/wiki/Build-Patches).
+</details>
+
+## Install Build Patch
+**Usage:** Plugins menu > BrawlInstaller Plugins > Files > Install Build Patch
+<details>
+<summary><b>Summary:</b> Allows you to select a .buildpatch to automatically apply to your build.</summary>
+
+***
+
+This plugin locates all the files to be replaced or patched from a .buildpatch file and applies the appropriate changes to them. For more detailed information on how it works, see the guide on [build patches](https://github.com/squidgy617/BrawlInstallerPlugins/wiki/Build-Patches).
+</details>
+
+</details>
+
+<details>
 <summary><h1>Other Plugins</h1></summary>
 
 ## Output Fighter Info To Text
