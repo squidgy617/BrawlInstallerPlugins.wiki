@@ -8,7 +8,7 @@ Most of the options in this form should be self-explanatory, but this documentat
 
 Upon opening the `Settings` plugin, you will be presented with the `Build Settings` menu.
 
-![image](https://user-images.githubusercontent.com/25260326/225783554-e07626b8-3dc1-4ac2-886b-9b4a3cf26189.png)
+![image](https://github.com/squidgy617/BrawlInstallerPlugins/assets/25260326/44c6a9b3-e056-4fa6-bd2e-cdcd5bfa77ba)
 
 This screen has numerous configurable options. The first thing to note, however, is that every option has a tooltip associated with it. Hover over any labels on the form to see a tooltip explaining what that setting means. This should be sufficient to learn about most of the settings, but if some are still confusing, read on.
 
@@ -42,6 +42,7 @@ The cosmetic settings section contains options related to the cosmetics used in 
     - <b>Result Screen</b> - Check this if your build uses stock icons on the result screen after a match to indicate KOs and deaths. When checked, stock icons will be installed to `STGRESULT.pac`. For PMEX REMIX, this should be unchecked, but for most other builds it should be checked.
     - <b>Rotation Mode</b> - Check this if your build uses stock icons to display characters in modes like Rotation Mode. When checked, stock icons will be installed to `StockFaceTex.brres`. For most builds, this should be checked.
     - <b>Battle UI</b> - Check this if your build uses character-specific stock icons during a match. When checked, stock icons will be installed to `info.pac`. On most modern builds, this should be checked, but for builds like PMEX REMIX and vanilla-style builds, this should be unchecked.
+    - <b>Single Stock</b> - Check this if your build only uses one stock icon per character - that is, they don't use a different stock icon for each costume. When checked, characters installed will only be installed with the _first_ stock icon in their character package. Additionally, when a costume is uninstalled, stock icons will not be uninstalled with it.
 
 - **Install Portrait Names** - Whether or not to install the names that appear on character portraits on the CSS. For most builds, this should be checked, but for Project+ builds, this should be unchecked.
 - **Install BP Names** - Whether or not to install the names that appear on the UI during battle. For most modern builds, this should be unchecked.
