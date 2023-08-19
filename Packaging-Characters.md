@@ -8,7 +8,7 @@ If preferred, you can also use this plugin to edit existing character packages. 
 
 Upon opening the `Package Character` plugin, you will be presented with the `Package Character` form.
 
-![image](https://user-images.githubusercontent.com/25260326/217980001-2a1688e8-440b-490c-a09a-aec1fdd024df.png)
+![image](https://github.com/squidgy617/BrawlInstallerPlugins/assets/25260326/0ae49dbb-3d03-4182-8f13-4874ef0ab59a)
 
 _Note: this is the form filled in with a character package. When creating a new one, it will look different._
 
@@ -192,7 +192,7 @@ This section contains miscellaneous settings and files used in your character pa
 
 These are settings used to configure Gecko codes included in some builds. You can find more information on some of these settings in the `FighterSettings.txt` section of the [Character Packages](https://github.com/squidgy617/BrawlInstallerPlugins/wiki/Character-Packages) page.
 
-![image](https://user-images.githubusercontent.com/25260326/216791208-a73553a5-3ef5-4d49-b187-e99b7bd8e26d.png)
+![image](https://github.com/squidgy617/BrawlInstallerPlugins/assets/25260326/2a1370c5-b109-418c-a192-f227696f3cf7)
 
 - **Credits Theme ID** - The song ID (in hex or decimal format) to be used for the fighter's credits music in Classic and All-Star mode. This is meant to be used if you want to set your character's credits theme to a vanilla character's - don't use it if you're already including a credits theme with your fighter!
 - **Trophy ID** - The trophy ID (in hex or decimal format) to be used for the fighter's trophy. This is meant to be used if you want to set your character's trophy to a vanilla trophy - don't use it if you're already including a trophy with your fighter!
@@ -209,6 +209,12 @@ These are settings used to configure Gecko codes included in some builds. You ca
         - **SFX IDs** - The SFX IDs, in order, used in the code `Jigglypuff Clone Rollout SFX Fix [codes, DesiacX]`.
     - **Bowser** - Settings for Bowser clones.
         - **Bone ID** - The bone ID used in the code `Bowser Clone Fire Breath Bone Fix [KingJigglypuff]`.
+
+## Subspace
+
+This section has only a single field for a Subspace door ID. This is the ID of the door that must be passed through for the character to be unlocked in SSE mode. If left blank, the character will be unlocked per conditions specified in build settings. In hex, this ID should match the GDOR ID displayed in BrawlCrate (e.g. a GDOR ID of `4900102` should be written here as `0x4900102`). For more information on using door IDs and SSE mode, see [this guide](https://docs.google.com/document/d/1sV2OOMpN8RueWW9MU3qsPCyx5NSoPS7sbuQsGDFTWQI/edit#heading=h.20fhpnk1ljj4) by Kapedani.
+
+![image](https://github.com/squidgy617/BrawlInstallerPlugins/assets/25260326/a9591493-6bde-4c3e-b286-e6e19d9bb548)
 
 ## Trophy Settings
 
@@ -230,13 +236,23 @@ This section covers the fields used to configure a trophy for your fighter. For 
 
 This section includes a simple text field where you can type any information that you'd like to have included in a README in the character package.
 
-![image](https://user-images.githubusercontent.com/25260326/216792020-f61a50f8-8c75-4d0c-a41e-8a4a9e742a84.png)
+![image](https://github.com/squidgy617/BrawlInstallerPlugins/assets/25260326/8f963ed9-6445-497e-a7f0-def925a95759)
 
 # Bonus Files
 
 This section includes a simple file list. You can click the "Browse" button and select any number of files you'd like, and they will be included with your character package in a "Bonus" folder. Use this to include any extra files you want to allow users to install manually on top of your character package. You could even add a readme file to this file list to explain how the files are used.
 
 ![image](https://user-images.githubusercontent.com/25260326/216792493-0dbc09a9-bd7c-45c3-99e3-215b9af511f6.png)
+
+# Build Patch
+
+This section includes a file list. You can click the "Browse" button to select any number of `.buildpatch` files you would like to have applied when the character is installed. When a file in the list is selected, you can modify the `Description` field to change the description for that build patch.
+
+When the character is installed, users will be asked if they would like to install the build patches included here, and they will be shown the description you entered for each one. If the users choose to install them, the build patches will automatically be applied to their build. Build patches can be useful to include additional optional content with a character.
+
+For more information on build patches, [see the guide on them](https://github.com/squidgy617/BrawlInstallerPlugins/wiki/Build-Patches).
+
+![image](https://github.com/squidgy617/BrawlInstallerPlugins/assets/25260326/2cd52469-286c-4379-9a9a-d570a5d89591)
 
 # Conclusion
 
