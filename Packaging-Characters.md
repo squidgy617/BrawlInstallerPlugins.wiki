@@ -8,7 +8,7 @@ If preferred, you can also use this plugin to edit existing character packages. 
 
 Upon opening the `Package Character` plugin, you will be presented with the `Package Character` form.
 
-![image](https://github.com/squidgy617/BrawlInstallerPlugins/assets/25260326/0ae49dbb-3d03-4182-8f13-4874ef0ab59a)
+![image](https://github.com/squidgy617/BrawlInstallerPlugins/assets/25260326/df5d0f9b-22d8-451a-8dd4-1aa3f474a7f7)
 
 _Note: this is the form filled in with a character package. When creating a new one, it will look different._
 
@@ -149,9 +149,9 @@ This section covers the main files needed for a fighter to function.
 
 This section covers the files used for the core functionality of the character.
 
-![image](https://user-images.githubusercontent.com/25260326/217978116-bfb17cae-f678-4c5f-bd32-184efadfe44f.png)
+![image](https://github.com/squidgy617/BrawlInstallerPlugins/assets/25260326/47e98b25-bdc3-4fee-a157-04e1c359ee93)
 
-- **PAC Files** - The list of fighter .pac files that will be used for your character. The `+` and `-` buttons are used to add new entries to the drop down below. This drop down lets you choose between multiple sets of .pac files. If you include multiple sets of .pac files with your fighter, users will be presented an option to choose which version they want to install upon character installation. You can use the `Name` and `Desc` boxes to configure a name and description for the selected file set that will be presented to users when they make this choice. Use the "Browse" button to select all .pac files you would like to include in the selected file set.
+- **Fighter Folder** - The directory containing the `.pac` files that will be used for the fighter. The `+` and `-` buttons are used to add new entries to the drop down below. This drop down lets you choose between multiple sets of .pac files. If you include multiple sets of .pac files with your fighter, users will be presented an option to choose which version they want to install upon character installation. You can use the `Name` and `Desc` boxes to configure a name and description for the selected file set that will be presented to users when they make this choice. Use the "Browse" button to select the directory containing the .pac files you would like to include in the selected file set. Any files or folders within the directory will be installed along with the character.
 - **Ex Configs** - The list of Ex config .dat files that will be used for your character. Use the "Browse" button to select all desired files at once, and ensure they contain "Fighter", "Cosmetic", "Slot", or "CSSSlot" in their name as appropriate.
 - **Module** - The module .rel file to be used for your character. Supported modules at this time include all Ex modules, plus the following: Marth, Sonic, Lucario, and Pit's patched Project M module.
 
