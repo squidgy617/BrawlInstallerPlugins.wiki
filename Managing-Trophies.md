@@ -1,5 +1,7 @@
 This serves as a guide for managing trophies in your build using the BrawlInstaller plugin suite.
 
+**NOTE:** It is not currently known how trophies with new IDs can affect save files. While no issues have been found during testing, be advised that using new IDs is considered experimental. If you wish to be absolutely safe, try to use existing IDs only instead of new ones.
+
 # Installing Trophies
 
 To start with this guide, you'll first want to follow the installation instructions on the main page. Afterward, open BrawlCrate and navigate to `Plugins > BrawlInstaller Plugins > Install > Install Trophy`.
