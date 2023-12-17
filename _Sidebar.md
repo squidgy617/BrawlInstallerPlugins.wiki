@@ -10,6 +10,7 @@
     - [Managing Costumes](https://github.com/squidgy617/BrawlInstallerPlugins/wiki/Managing-Costumes)
     - [Managing Music](https://github.com/squidgy617/BrawlInstallerPlugins/wiki/Managing-Music)
     - [Managing Stages](https://github.com/squidgy617/BrawlInstallerPlugins/wiki/Managing-Stages)
+    - [Managing Trophies](https://github.com/squidgy617/BrawlInstallerPlugins/wiki/Managing-Trophies)
     - [Comparing and Patching](https://github.com/squidgy617/BrawlInstallerPlugins/wiki/Comparing-and-Patching)
     - [Build Patches](https://github.com/squidgy617/BrawlInstallerPlugins/wiki/Build-Patches)
     - [Using ID Pickers](https://github.com/squidgy617/BrawlInstallerPlugins/wiki/Using-ID-Pickers)
